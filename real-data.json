@@ -1,0 +1,1919 @@
+{
+  "modName": "Türkiye Real Data Paketi (2024-2026)",
+  "version": "2.0.0",
+  "author": "KÜRSÜ Topluluk & Wikipedia Verisi",
+  "description": "20 gerçek siyasi parti, 67. Hükûmet kabine bakanları, 81 il ve 973 ilçe belediye başkanını içeren resmi Real Data v2 paketi.",
+  "parties": [
+    {
+      "id": "rival-akp",
+      "name": "Adalet ve Kalkınma Partisi",
+      "shortName": "AKP",
+      "color": "#F59E0B",
+      "leaderName": "Recep Tayyip Erdoğan",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/AK_Parti_logo.svg/240px-AK_Parti_logo.svg.png",
+      "initialVoteShare": 30.5,
+      "strongholdRegions": [
+        "İç Anadolu",
+        "Karadeniz"
+      ],
+      "ideology": {
+        "economy": 58,
+        "social": 22,
+        "nationalism": 64,
+        "foreignPolicy": 68
+      },
+      "tagline": "Geniş teşkilat ağı ve muhafazakar-kalkınmacı seçmen tabanı."
+    },
+    {
+      "id": "rival-ydp",
+      "name": "Cumhuriyet Halk Partisi",
+      "shortName": "CHP",
+      "color": "#EF4444",
+      "leaderName": "Özgür Özel",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/CHP_logo.svg/240px-CHP_logo.svg.png",
+      "initialVoteShare": 31.2,
+      "strongholdRegions": [
+        "Ege",
+        "Marmara",
+        "Akdeniz"
+      ],
+      "ideology": {
+        "economy": 34,
+        "social": 78,
+        "nationalism": 48,
+        "foreignPolicy": 28
+      },
+      "tagline": "Sosyal demokrat, cumhuriyetçi ve büyükşehir belediyelerinde güçlü ana muhalefet."
+    },
+    {
+      "id": "rival-bvp",
+      "name": "Milliyetçi Hareket Partisi",
+      "shortName": "MHP",
+      "color": "#0EA5E9",
+      "leaderName": "Devlet Bahçeli",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/MHP_logo.svg/240px-MHP_logo.svg.png",
+      "initialVoteShare": 8.8,
+      "strongholdRegions": [
+        "İç Anadolu",
+        "Akdeniz"
+      ],
+      "ideology": {
+        "economy": 46,
+        "social": 30,
+        "nationalism": 94,
+        "foreignPolicy": 76
+      },
+      "tagline": "Köklü ülkücü taban ve devletçi-milliyetçi çizgi."
+    },
+    {
+      "id": "rival-ozp",
+      "name": "İYİ Parti",
+      "shortName": "İYİ",
+      "color": "#38BDF8",
+      "leaderName": "Müsavat Dervişoğlu",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/IYI_Parti_logo.svg/240px-IYI_Parti_logo.svg.png",
+      "initialVoteShare": 5.4,
+      "strongholdRegions": [
+        "Marmara",
+        "Ege"
+      ],
+      "ideology": {
+        "economy": 68,
+        "social": 58,
+        "nationalism": 74,
+        "foreignPolicy": 34
+      },
+      "tagline": "Merkez sağ, milliyetçi ve parlamenter sistem savunucusu."
+    },
+    {
+      "id": "rival-ehp",
+      "name": "Halkların Eşitlik ve Demokrasi Partisi",
+      "shortName": "DEM",
+      "color": "#8B5CF6",
+      "leaderName": "Tuncer Bakırhan",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/DEM_Parti_logo.svg/240px-DEM_Parti_logo.svg.png",
+      "initialVoteShare": 8.6,
+      "strongholdRegions": [
+        "Güneydoğu Anadolu",
+        "Doğu Anadolu"
+      ],
+      "ideology": {
+        "economy": 20,
+        "social": 76,
+        "nationalism": 18,
+        "foreignPolicy": 58
+      },
+      "tagline": "Doğu ve Güneydoğu illerinde yüksek örgütlülüğe sahip parti."
+    },
+    {
+      "id": "extra-zfr",
+      "name": "Zafer Partisi",
+      "shortName": "ZP",
+      "color": "#DC2626",
+      "leaderName": "Ümit Özdağ",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Zafer_Partisi_logo.svg/240px-Zafer_Partisi_logo.svg.png",
+      "initialVoteShare": 3.4,
+      "strongholdRegions": [
+        "Marmara",
+        "İç Anadolu"
+      ],
+      "ideology": {
+        "economy": 52,
+        "social": 42,
+        "nationalism": 96,
+        "foreignPolicy": 80
+      },
+      "tagline": "Sığınmacı karşıtı sert politika ve Atatürkçü milliyetçi genç taban."
+    },
+    {
+      "id": "extra-yrp",
+      "name": "Yeniden Refah Partisi",
+      "shortName": "YRP",
+      "color": "#16A34A",
+      "leaderName": "Fatih Erbakan",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Yeniden_Refah_Partisi_logo.svg/240px-Yeniden_Refah_Partisi_logo.svg.png",
+      "initialVoteShare": 4.8,
+      "strongholdRegions": [
+        "İç Anadolu",
+        "Doğu Anadolu",
+        "Karadeniz"
+      ],
+      "ideology": {
+        "economy": 40,
+        "social": 14,
+        "nationalism": 62,
+        "foreignPolicy": 82
+      },
+      "tagline": "Milli Görüş geleneğini sürdüren muhafazakar ve üretim odaklı hareket."
+    },
+    {
+      "id": "extra-tip",
+      "name": "Türkiye İşçi Partisi",
+      "shortName": "TİP",
+      "color": "#B91C1C",
+      "leaderName": "Erkan Baş",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/T%C3%BCrkiye_%C4%B0%C5%9F%C3%A7i_Partisi_logo.svg/240px-T%C3%BCrkiye_%C4%B0%C5%9F%C3%A7i_Partisi_logo.svg.png",
+      "initialVoteShare": 1.9,
+      "strongholdRegions": [
+        "Marmara",
+        "Ege"
+      ],
+      "ideology": {
+        "economy": 10,
+        "social": 88,
+        "nationalism": 18,
+        "foreignPolicy": 70
+      },
+      "tagline": "Sosyalist, emekçi ve kentli gençlik odaklı sol muhalefet."
+    },
+    {
+      "id": "extra-anahtar",
+      "name": "Anahtar Parti",
+      "shortName": "A",
+      "color": "#0D9488",
+      "leaderName": "Yavuz Ağıralioğlu",
+      "initialVoteShare": 1.8,
+      "strongholdRegions": [
+        "Karadeniz",
+        "İç Anadolu"
+      ],
+      "ideology": {
+        "economy": 55,
+        "social": 36,
+        "nationalism": 78,
+        "foreignPolicy": 58
+      },
+      "tagline": "Liyakat, adalet ve merkez milliyetçi çizgide yeni siyasi hareket."
+    },
+    {
+      "id": "extra-saadet",
+      "name": "Saadet Partisi",
+      "shortName": "SP",
+      "color": "#E11D48",
+      "leaderName": "Mahmut Arıkan",
+      "initialVoteShare": 1.3,
+      "strongholdRegions": [
+        "İç Anadolu"
+      ],
+      "ideology": {
+        "economy": 38,
+        "social": 18,
+        "nationalism": 54,
+        "foreignPolicy": 78
+      },
+      "tagline": "Adil düzen ve ahlak odaklı köklü Milli Görüş partisi."
+    },
+    {
+      "id": "extra-deva",
+      "name": "DEVA Partisi",
+      "shortName": "DEVA",
+      "color": "#0284C7",
+      "leaderName": "Ali Babacan",
+      "initialVoteShare": 1.2,
+      "strongholdRegions": [
+        "Marmara"
+      ],
+      "ideology": {
+        "economy": 84,
+        "social": 66,
+        "nationalism": 34,
+        "foreignPolicy": 20
+      },
+      "tagline": "Piyasa ekonomisi, hukukun üstünlüğü ve kurumsal reform odaklı."
+    },
+    {
+      "id": "extra-bbp",
+      "name": "Büyük Birlik Partisi",
+      "shortName": "BBP",
+      "color": "#991B1B",
+      "leaderName": "Mustafa Destici",
+      "initialVoteShare": 1.1,
+      "strongholdRegions": [
+        "İç Anadolu"
+      ],
+      "ideology": {
+        "economy": 48,
+        "social": 20,
+        "nationalism": 88,
+        "foreignPolicy": 72
+      },
+      "tagline": "Türk-İslam ülküsü ve muhafazakar milliyetçi taban."
+    },
+    {
+      "id": "extra-gelecek",
+      "name": "Gelecek Partisi",
+      "shortName": "GP",
+      "color": "#22C55E",
+      "leaderName": "Ahmet Davutoğlu",
+      "initialVoteShare": 0.7,
+      "strongholdRegions": [
+        "İç Anadolu"
+      ],
+      "ideology": {
+        "economy": 62,
+        "social": 32,
+        "nationalism": 52,
+        "foreignPolicy": 55
+      },
+      "tagline": "Muhafazakar demokrat ve parlamenter sistem yanlısı."
+    },
+    {
+      "id": "extra-memleket",
+      "name": "Memleket Partisi",
+      "shortName": "MP",
+      "color": "#2563EB",
+      "leaderName": "Muharrem İnce",
+      "initialVoteShare": 0.9,
+      "strongholdRegions": [
+        "Ege",
+        "Marmara"
+      ],
+      "ideology": {
+        "economy": 45,
+        "social": 74,
+        "nationalism": 66,
+        "foreignPolicy": 45
+      },
+      "tagline": "Atatürkçü, laik ve bilim-teknoloji odaklı hareket."
+    },
+    {
+      "id": "extra-dp",
+      "name": "Demokrat Parti",
+      "shortName": "DP",
+      "color": "#DC2626",
+      "leaderName": "Gültekin Uysal",
+      "initialVoteShare": 0.6,
+      "strongholdRegions": [
+        "Ege"
+      ],
+      "ideology": {
+        "economy": 72,
+        "social": 42,
+        "nationalism": 58,
+        "foreignPolicy": 35
+      },
+      "tagline": "Tarihi merkez sağ geleneğinin temsilcisi."
+    },
+    {
+      "id": "extra-huda",
+      "name": "HÜDA PAR",
+      "shortName": "HÜDA",
+      "color": "#15803D",
+      "leaderName": "Zekeriya Yapıcıoğlu",
+      "initialVoteShare": 0.9,
+      "strongholdRegions": [
+        "Güneydoğu Anadolu"
+      ],
+      "ideology": {
+        "economy": 44,
+        "social": 10,
+        "nationalism": 26,
+        "foreignPolicy": 76
+      },
+      "tagline": "Güneydoğu’da muhafazakar ve İslami hassasiyetli taban."
+    },
+    {
+      "id": "extra-vatan",
+      "name": "Vatan Partisi",
+      "shortName": "VP",
+      "color": "#7F1D1D",
+      "leaderName": "Doğu Perinçek",
+      "initialVoteShare": 0.4,
+      "strongholdRegions": [],
+      "ideology": {
+        "economy": 18,
+        "social": 55,
+        "nationalism": 82,
+        "foreignPolicy": 95
+      },
+      "tagline": "Avrasyacı, kamucu ve anti-emperyalist çizgi."
+    },
+    {
+      "id": "extra-tkp",
+      "name": "Türkiye Komünist Partisi",
+      "shortName": "TKP",
+      "color": "#991B1B",
+      "leaderName": "Kemal Okuyan",
+      "initialVoteShare": 0.5,
+      "strongholdRegions": [
+        "Doğu Anadolu"
+      ],
+      "ideology": {
+        "economy": 5,
+        "social": 86,
+        "nationalism": 20,
+        "foreignPolicy": 85
+      },
+      "tagline": "Devletçi, laik ve işçi sınıfı odaklı komünist parti."
+    },
+    {
+      "id": "extra-sol",
+      "name": "SOL Parti",
+      "shortName": "SOL",
+      "color": "#E11D48",
+      "leaderName": "Önder İşleyen",
+      "initialVoteShare": 0.4,
+      "strongholdRegions": [
+        "Karadeniz"
+      ],
+      "ideology": {
+        "economy": 12,
+        "social": 84,
+        "nationalism": 22,
+        "foreignPolicy": 72
+      },
+      "tagline": "Halkçı, kamucu ve yerel dayanışma odaklı sol hareket."
+    },
+    {
+      "id": "extra-dsp",
+      "name": "Demokratik Sol Parti",
+      "shortName": "DSP",
+      "color": "#0369A1",
+      "leaderName": "Önder Aksakal",
+      "initialVoteShare": 0.4,
+      "strongholdRegions": [],
+      "ideology": {
+        "economy": 32,
+        "social": 64,
+        "nationalism": 60,
+        "foreignPolicy": 56
+      },
+      "tagline": "Bülent Ecevit geleneğinden gelen demokratik sol parti."
+    }
+  ],
+  "cabinetPool": [
+    {
+      "id": "cab-real-1",
+      "name": "Akın Gürlek",
+      "title": "Adalet Bakanı",
+      "specialty": "justice",
+      "competence": 88,
+      "weeklySalary": 50000,
+      "bio": "67. Türkiye Hükûmeti Adalet Bakanı."
+    },
+    {
+      "id": "cab-real-2",
+      "name": "Mahinur Özdemir Göktaş",
+      "title": "Aile ve Sosyal Hizmetler Bakanı",
+      "specialty": "health",
+      "competence": 91,
+      "weeklySalary": 53000,
+      "bio": "67. Türkiye Hükûmeti Aile ve Sosyal Hizmetler Bakanı."
+    },
+    {
+      "id": "cab-real-3",
+      "name": "Vedat Işıkhan",
+      "title": "Çalışma ve Sosyal Güvenlik Bakanı",
+      "specialty": "economy",
+      "competence": 94,
+      "weeklySalary": 44000,
+      "bio": "67. Türkiye Hükûmeti Çalışma ve Sosyal Güvenlik Bakanı."
+    },
+    {
+      "id": "cab-real-4",
+      "name": "Murat Kurum",
+      "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanı",
+      "specialty": "justice",
+      "competence": 83,
+      "weeklySalary": 47000,
+      "bio": "67. Türkiye Hükûmeti Çevre, Şehircilik ve İklim Değişikliği Bakanı."
+    },
+    {
+      "id": "cab-real-5",
+      "name": "Hakan Fidan",
+      "title": "Dışişleri Bakanı",
+      "specialty": "foreign",
+      "competence": 86,
+      "weeklySalary": 50000,
+      "bio": "67. Türkiye Hükûmeti Dışişleri Bakanı."
+    },
+    {
+      "id": "cab-real-6",
+      "name": "Alparslan Bayraktar",
+      "title": "Enerji ve Tabii Kaynaklar Bakanı",
+      "specialty": "economy",
+      "competence": 89,
+      "weeklySalary": 53000,
+      "bio": "67. Türkiye Hükûmeti Enerji ve Tabii Kaynaklar Bakanı."
+    },
+    {
+      "id": "cab-real-7",
+      "name": "Osman Aşkın Bak",
+      "title": "Gençlik ve Spor Bakanı",
+      "specialty": "education",
+      "competence": 92,
+      "weeklySalary": 44000,
+      "bio": "67. Türkiye Hükûmeti Gençlik ve Spor Bakanı."
+    },
+    {
+      "id": "cab-real-8",
+      "name": "Mehmet Şimşek",
+      "title": "Hazine ve Maliye Bakanı",
+      "specialty": "economy",
+      "competence": 95,
+      "weeklySalary": 47000,
+      "bio": "67. Türkiye Hükûmeti Hazine ve Maliye Bakanı."
+    },
+    {
+      "id": "cab-real-9",
+      "name": "Mustafa Çiftçi",
+      "title": "İçişleri Bakanı",
+      "specialty": "interior",
+      "competence": 84,
+      "weeklySalary": 50000,
+      "bio": "67. Türkiye Hükûmeti İçişleri Bakanı."
+    },
+    {
+      "id": "cab-real-10",
+      "name": "Mehmet Ersoy",
+      "title": "Kültür ve Turizm Bakanı",
+      "specialty": "education",
+      "competence": 87,
+      "weeklySalary": 53000,
+      "bio": "67. Türkiye Hükûmeti Kültür ve Turizm Bakanı."
+    },
+    {
+      "id": "cab-real-11",
+      "name": "Yusuf Tekin",
+      "title": "Millî Eğitim Bakanı",
+      "specialty": "education",
+      "competence": 90,
+      "weeklySalary": 44000,
+      "bio": "67. Türkiye Hükûmeti Millî Eğitim Bakanı."
+    },
+    {
+      "id": "cab-real-12",
+      "name": "Yaşar Güler",
+      "title": "Millî Savunma Bakanı",
+      "specialty": "interior",
+      "competence": 93,
+      "weeklySalary": 47000,
+      "bio": "67. Türkiye Hükûmeti Millî Savunma Bakanı."
+    },
+    {
+      "id": "cab-real-13",
+      "name": "Kemal Memişoğlu",
+      "title": "Sağlık Bakanı",
+      "specialty": "health",
+      "competence": 82,
+      "weeklySalary": 50000,
+      "bio": "67. Türkiye Hükûmeti Sağlık Bakanı."
+    },
+    {
+      "id": "cab-real-14",
+      "name": "Mehmet Fatih Kacır",
+      "title": "Sanayi ve Teknoloji Bakanı",
+      "specialty": "economy",
+      "competence": 85,
+      "weeklySalary": 53000,
+      "bio": "67. Türkiye Hükûmeti Sanayi ve Teknoloji Bakanı."
+    },
+    {
+      "id": "cab-real-15",
+      "name": "İbrahim Yumaklı",
+      "title": "Tarım ve Orman Bakanı",
+      "specialty": "economy",
+      "competence": 88,
+      "weeklySalary": 44000,
+      "bio": "67. Türkiye Hükûmeti Tarım ve Orman Bakanı."
+    },
+    {
+      "id": "cab-real-16",
+      "name": "Ömer Bolat",
+      "title": "Ticaret Bakanı",
+      "specialty": "economy",
+      "competence": 91,
+      "weeklySalary": 47000,
+      "bio": "67. Türkiye Hükûmeti Ticaret Bakanı."
+    },
+    {
+      "id": "cab-real-17",
+      "name": "Abdulkadir Uraloğlu",
+      "title": "Ulaştırma ve Altyapı Bakanı",
+      "specialty": "economy",
+      "competence": 94,
+      "weeklySalary": 50000,
+      "bio": "67. Türkiye Hükûmeti Ulaştırma ve Altyapı Bakanı."
+    }
+  ],
+  "localLeaders": {
+    "10": {
+      "mayor": "Ahmet Akın",
+      "districts": {
+        "Altıeylül": "Hakan Şehirli",
+        "Ayvalık": "Mesut Ergin",
+        "Balya": "Orhan Gaga",
+        "Bandırma": "Dursun Mirza",
+        "Bigadiç": "Mustafa Göksel",
+        "Burhaniye": "Ali Kemal Deveciler",
+        "Dursunbey": "Ramazan Bahçavan",
+        "Edremit": "Mehmet Ertaş",
+        "Erdek": "Burhan Karışık",
+        "Gömeç": "Melih Bağcı",
+        "Gönen": "İbrahim Palaz",
+        "Havran": "Emin Ersoy",
+        "İvrindi": "Önder Lapanta",
+        "Karesi": "Mesut Akbıyık",
+        "Kepsut": "İsmail Cankul",
+        "Manyas": "Ahmet Duru",
+        "Marmara": "Aydın Dinçer",
+        "Savaştepe": "Ali Koyuncu",
+        "Sındırgı": "Serkan Sak",
+        "Susurluk": "Hakan Yıldırım Semizel"
+      }
+    },
+    "11": {
+      "mayor": "Melek Mızrak Subaşı",
+      "districts": {
+        "Bozüyük": "Mehmet Talat Bakkalcıoğlu",
+        "Gölpazarı": "Hayri Suer",
+        "İnhisar": "Nihal Arslan",
+        "Osmaneli": "Bekir Torun",
+        "Pazaryeri": "Zekiye Tekin",
+        "Söğüt": "Ferhat Durgut",
+        "Yenipazar": "İlhan Özden",
+        "Bilecik Merkez": "Melek Mızrak Subaşı"
+      }
+    },
+    "12": {
+      "mayor": "Erdal Arıkan",
+      "districts": {
+        "Adaklı": "Erdal Almalı",
+        "Genç": "Kemal Tartar",
+        "Karlıova": "Veysi Bingöl",
+        "Kiğı": "Hikmet Özüağ",
+        "Solhan": "Abdulhakim Yıldız",
+        "Yayladere": "Nadir Ergin",
+        "Yedisu": "Sedat Uçar",
+        "Bingöl Merkez": "Erdal Arıkan"
+      }
+    },
+    "13": {
+      "mayor": "Nesrullah Tanğlay",
+      "districts": {
+        "Adilcevaz": "Abdullah Akbaba",
+        "Ahlat": "Yavuz Gülmez",
+        "Güroymak": "Eşref Mutlu",
+        "Hizan": "Yahya Şam",
+        "Mutki": "Vahdettin Barlak",
+        "Tatvan": "Mümin Erol",
+        "Bitlis Merkez": "Nesrullah Tanğlay"
+      }
+    },
+    "14": {
+      "mayor": "Tanju Özcan",
+      "districts": {
+        "Dörtdivan": "Hamza Efe",
+        "Gerede": "Mustafa Allar",
+        "Göynük": "Ali Oral",
+        "Kıbrıscık": "Emin Tekemen",
+        "Mengen": "Vural Turan",
+        "Mudurnu": "Doğan Onurlu",
+        "Seben": "Uygar Oturakdaş",
+        "Yeniçağa": "Recayi Çağlar",
+        "Bolu Merkez": "Tanju Özcan"
+      }
+    },
+    "15": {
+      "mayor": "Ali Orkun Ercengiz",
+      "districts": {
+        "Ağlasun": "Ali Ulusoy",
+        "Altınyayla": "Selen Kınalı",
+        "Bucak": "Hülya Gümüş",
+        "Çavdır": "Ali Okan Yücel",
+        "Çeltikçi": "Ramazan Ezin",
+        "Gölhisar": "İbrahim Sertbaş",
+        "Karamanlı": "Fatih Selimoğlu",
+        "Kemer": "İsmail Asan",
+        "Tefenni": "Ümit Alagöz",
+        "Yeşilova": "Okan Kurd",
+        "Burdur Merkez": "Ali Orkun Ercengiz"
+      }
+    },
+    "16": {
+      "mayor": "Mustafa Bozbey",
+      "districts": {
+        "Büyükorhan": "Kamil Turhan",
+        "Gemlik": "Şükrü Deviren",
+        "Gürsu": "Mustafa Işık",
+        "Harmancık": "Haşim Ali Arıkan",
+        "İnegöl": "Alper Taban",
+        "İznik": "Kağan Mehmet Usta",
+        "Karacabey": "Fatih Karabatı",
+        "Keles": "Ali Doğru",
+        "Kestel": "Ferhat Erol",
+        "Mudanya": "Deniz Dalgıç",
+        "Mustafakemalpaşa": "[[Şükrü Erdem",
+        "Nilüfer": "Şadi Özdemir",
+        "Orhaneli": "Ali Osman Tayır",
+        "Orhangazi": "Bekir Aydın",
+        "Osmangazi": "[[Erkan Aydın (siyasetçi)",
+        "Yenişehir": "Ercan Özel",
+        "Yıldırım": "Oktay Yılmaz"
+      }
+    },
+    "17": {
+      "mayor": "Muharrem Erkek",
+      "districts": {
+        "Ayvacık": "Mesut Bayram",
+        "Bayramiç": "Hasan Cem Atılgan",
+        "Biga": "Alper Şen",
+        "Bozcaada": "Yahya Göztepe",
+        "Çan": "Harun Arslan",
+        "Eceabat": "Saim Zileli",
+        "Ezine": "Güray Yüksel",
+        "Gelibolu": "Ali Kamil Soyuak",
+        "Gökçeada": "Bülent Ecevit Atalay",
+        "Lapseki": "Atilla Öztürk",
+        "Yenice": "Veysel Acar",
+        "Çanakkale Merkez": "Muharrem Erkek"
+      }
+    },
+    "18": {
+      "mayor": "İsmail Hakkı Esen",
+      "districts": {
+        "Atkaracalar": "Harun Oflaz",
+        "Bayramören": "Raşit Güngör",
+        "Çerkeş": "Hasan Sopacı",
+        "Eldivan": "Mustafa Lafcı",
+        "Ilgaz": "Mehmed Öztürk",
+        "Kızılırmak": "Erol Şentürk",
+        "Korgun": "Hasan Hüseyin Kozan",
+        "Kurşunlu": "Şerafettin Uslu",
+        "Orta": "Ömer Bezci",
+        "Şabanözü": "Faik Özcan",
+        "Yapraklı": "Ömer Güngör",
+        "Çankırı Merkez": "İsmail Hakkı Esen"
+      }
+    },
+    "19": {
+      "mayor": "Halil İbrahim Aşgın",
+      "districts": {
+        "Alaca": "Şerif Arslan",
+        "Bayat": "Ahmet Bahadır Ünlü",
+        "Boğazkale": "Adem Özel",
+        "Dodurga": "İsmail Çetinkaya",
+        "İskilip": "İsmail Çizikci",
+        "Kargı": "Hamit Dereli",
+        "Laçin": "Mustafa Toydemir",
+        "Mecitözü": "Veli Aylar",
+        "Oğuzlar": "Mustafa Cebeci",
+        "Ortaköy": "Taner İsbir",
+        "Osmancık": "Ahmet Gelgör",
+        "Sungurlu": "Muhsin Dere",
+        "Uğurludağ": "Remzi Torun",
+        "Çorum Merkez": "Halil İbrahim Aşgın"
+      }
+    },
+    "20": {
+      "mayor": "Bülent Nuri Çavuşoğlu",
+      "districts": {
+        "Acıpayam": "Levent Yıldırım",
+        "Babadağ": "Murat Kumral",
+        "Baklan": "Yusuf Gülsever",
+        "Bekilli": "Önder Demir",
+        "Beyağaç": "Sezayi Pütün",
+        "Bozkurt": "Birsen Çelik",
+        "Buldan": "Mehmet Ali Orpak",
+        "Çal": "Ahmet Hakan",
+        "Çameli": "Cengiz Arslan",
+        "Çardak": "Ali Altıner",
+        "Çivril": "Semih Dere",
+        "Güney": "Mehmet Ali Eraydın",
+        "Honaz": "Yüksel Kepenek",
+        "Kale": "Erkan Hayla",
+        "Merkezefendi": "Şeniz Doğan",
+        "Pamukkale": "Ali Rıza Ertemür",
+        "Sarayköy": "Mehmet Salih Konya",
+        "Serinhisar": "Osman Kılıç",
+        "Tavas": "Kadir Tatık"
+      }
+    },
+    "21": {
+      "mayor": "Ayşe Serra Bucak Küçük",
+      "districts": {
+        "Bağlar": "Siraç Çelik",
+        "Bismil": "Mizgin Ekin",
+        "Çermik": "Şehmus Karamehmetoğlu",
+        "Çınar": "Semra Akyüz",
+        "Çüngüş": "Ali Suat Akmeşe",
+        "Dicle": "Haci Akengin",
+        "Eğil": "Fırat Seydaoğlu",
+        "Ergani": "Şiyar Güldiken",
+        "Hani": "Besile Narin",
+        "Hazro": "Fuat Mehmetoğlu",
+        "Kayapınar": "Gülşen Sincar",
+        "Kocaköy": "Mehmet Şık",
+        "Kulp": "Fatma Ay",
+        "Lice": "Dilek Diyar Özer",
+        "Silvan": "Sevim Biçici",
+        "Sur": "Adnan Örhan",
+        "Yenişehir": "Safiye Akdağ"
+      }
+    },
+    "22": {
+      "mayor": "Filiz Gencan Akın",
+      "districts": {
+        "Enez": "Özkan Günenç",
+        "Havsa": "Hüseyin Özden",
+        "İpsala": "Mehmet Kerman",
+        "Keşan": "Mehmet Özcan",
+        "Lalapaşa": "Zafer Sezgin Geldi",
+        "Meriç": "Yunus Atay",
+        "Süloğlu": "Mehmet Ormankıran",
+        "Uzunköprü": "Ediz Martin",
+        "Edirne Merkez": "Filiz Gencan Akın"
+      }
+    },
+    "23": {
+      "mayor": "Şahin Şerifoğulları",
+      "districts": {
+        "Ağın": "Şeref Çakar",
+        "Alacakaya": "Zafer Altınışık",
+        "Arıcak": "Mehmet Yılmaz Yalçınkaya",
+        "Baskil": "Tuncer Turus",
+        "Karakoçan": "Cafer Oğur",
+        "Keban": "Yücel Doğan",
+        "Kovancılar": "Vahap Gök",
+        "Maden": "Musa Orhan",
+        "Palu": "Muhammet Septioğlu",
+        "Sivrice": "Ebubekir Irmak",
+        "Elâzığ Merkez": "Şahin Şerifoğulları"
+      }
+    },
+    "24": {
+      "mayor": "Bekir Aksun",
+      "districts": {
+        "Çayırlı": "Oktay Efe",
+        "İliç": "Mehmet Elçi",
+        "Kemah": "Cevdet Bayram",
+        "Kemaliye": "Erdem Atmaca",
+        "Otlukbeli": "Yusuf Tektaş",
+        "Refahiye": "Fatih Kök",
+        "Tercan": "Mehmet Yılmaz",
+        "Üzümlü": "Lütfi Yakut",
+        "Erzincan Merkez": "Bekir Aksun"
+      }
+    },
+    "25": {
+      "mayor": "Mehmet Sekmen",
+      "districts": {
+        "Aşkale": "Şenol Polat",
+        "Aziziye": "Emrullah Akpunar",
+        "Çat": "Arif Hikmet Kılıç",
+        "Hınıs": "Serdal Şan",
+        "Horasan": "Hayrettin Özdemir",
+        "İspir": "Ahmet Coşkun",
+        "Karaçoban": "Kazim Erhan",
+        "Karayazı": "Bahar Göksu",
+        "Köprüköy": "Nevzat Karasu",
+        "Narman": "Aydemir Adem Kınalı",
+        "Oltu": "Adem Çelebi",
+        "Olur": "Vedat Ergün",
+        "Palandöken": "Muhammet Sunar",
+        "Pasinler": "Ünsal Sertoğlu",
+        "Pazaryolu": "İbrahim Şahin",
+        "Şenkaya": "Görbil Özcan",
+        "Tekman": "Abdurrahman Sever<ref>{{Web kaynağı",
+        "Tortum": "Muammer Yiğider",
+        "Uzundere": "Muhammet Halis Özsoy",
+        "Yakutiye": "Mahmut Uçar"
+      }
+    },
+    "26": {
+      "mayor": "Ayşe Ünlüce",
+      "districts": {
+        "Alpu": "Gürbüz Güller",
+        "Beylikova": "Hakan Karabacak",
+        "Çifteler": "Zehra Konakcı",
+        "Günyüzü": "Hidayet Özmen",
+        "Han": "Bekir Belceli",
+        "İnönü": "Serhat Hamamcı",
+        "Mahmudiye": "İshak Gündoğan",
+        "Mihalgazi": "Zeynep Güneş",
+        "Mihalıççık": "Haydar Çorum",
+        "Odunpazarı": "Kazım Kurt",
+        "Sarıcakaya": "Ahmet Dönmez",
+        "Seyitgazi": "Uğur Tepe",
+        "Sivrihisar": "Habil Dökmeci",
+        "Tepebaşı": "Ahmet Ataç"
+      }
+    },
+    "27": {
+      "mayor": "Fatma Şahin",
+      "districts": {
+        "Araban": "Mehmet Özdemir",
+        "İslahiye": "Kemal Vural",
+        "Karkamış": "Mustafa Güzel",
+        "Nizip": "Ali Doğan",
+        "Nurdağı": "Mehmet Yıldırır",
+        "Oğuzeli": "Bekir Öztekin",
+        "Şahinbey": "Mehmet İhsan Tahmazoğlu",
+        "Şehitkamil": "Umut Yılmaz",
+        "Yavuzeli": "Mehmet Kaya"
+      }
+    },
+    "28": {
+      "mayor": "Fuat Köse",
+      "districts": {
+        "Alucra": "Faruk Demirağ",
+        "Bulancak": "Necmi Sıbıç",
+        "Çamoluk": "Ergün Bakırhan",
+        "Çanakçı": "Tuncay Kasım",
+        "Dereli": "Kazım Zeki Şenlikoğlu",
+        "Doğankent": "Rüşan Özden",
+        "Espiye": "Erol Karadere",
+        "Eynesil": "Barış Güdük",
+        "Görele": "Hasbi Dede",
+        "Güce": "Aytekin Boduroğlu",
+        "Keşap": "Tuncay Muhammet Arışan",
+        "Piraziz": "Mahmut Esat Ayyıldız",
+        "Şebinkarahisar": "Ömer Şentürk",
+        "Tirebolu": "Bülent Kara",
+        "Yağlıdere": "Yaşar İbaş",
+        "Giresun Merkez": "Fuat Köse"
+      }
+    },
+    "29": {
+      "mayor": "Vedat Soner Başer",
+      "districts": {
+        "Kelkit": "Ünal Yılmaz",
+        "Köse": "Turgay Kesler",
+        "Kürtün": "Ahmet Kanat",
+        "Şiran": "Abdulbaki Kara",
+        "Torul": "Evren Evrim Özdemir",
+        "Gümüşhane Merkez": "Vedat Soner Başer"
+      }
+    },
+    "30": {
+      "mayor": "Mehmet Sıddık Akış",
+      "districts": {
+        "Çukurca": "Nazmi Demir",
+        "Derecik": "Hasan Dinç",
+        "Şemdinli": "Fahri Şakar",
+        "Yüksekova": "Şadiye Kırmızıgül",
+        "Hakkari Merkez": "Mehmet Sıddık Akış"
+      }
+    },
+    "31": {
+      "mayor": "Mehmet Öntürk",
+      "districts": {
+        "Altınözü": "Rifat Sarı",
+        "Antakya": "İbrahim Naci Yapar",
+        "Arsuz": "Sami Üstün",
+        "Belen": "İbrahim Gül",
+        "Defne": "Halil İbrahim Özgün",
+        "Dörtyol": "Bahadır Amaç",
+        "Erzin": "Ökkeş Elmasoğlu",
+        "Hassa": "Selahattin Çolak",
+        "İskenderun": "Mehmet Dönmez",
+        "Kırıkhan": "Ömer Erdal Çelik",
+        "Kumlu": "İbrahim Paç",
+        "Payas": "Bekir Altan",
+        "Reyhanlı": "Ahmet Salman Yumuşak",
+        "Samandağ": "Emrah Karaçay",
+        "Yayladağı": "Mehmet Yalçın"
+      }
+    },
+    "32": {
+      "mayor": "Şükrü Başdeğirmen",
+      "districts": {
+        "Aksu": "Veli Kahraman",
+        "Atabey": "Serdar Pehlivan",
+        "Eğirdir": "Mustafa Özer",
+        "Gelendost": "Mustafa Özmen{{efn",
+        "Gönen": "Osman Kesmen",
+        "Keçiborlu": "Yusuf Murat Parlak",
+        "Senirkent": "Hüseyin Baykal",
+        "Sütçüler": "İsmail Yurdabak",
+        "Şarkikaraağaç": "Ali Göçer",
+        "Uluborlu": "Ahmet Oğuz Bakır",
+        "Yalvaç": "Mustafa Kodal",
+        "Yenişarbademli": "Mehmet Özata",
+        "Isparta Merkez": "Şükrü Başdeğirmen"
+      }
+    },
+    "33": {
+      "mayor": "Vahap Seçer",
+      "districts": {
+        "Akdeniz": "Hoşyar Sarıyıldız",
+        "Anamur": "Durmuş Deniz",
+        "Aydıncık": "Özkan Kılıçarpa",
+        "Bozyazı": "Mustafa Çetinkaya",
+        "Çamlıyayla": "Mehmet Fatih Sofu",
+        "Erdemli": "Mustafa Kara",
+        "Gülnar": "Fatih Önge",
+        "Mezitli": "Ahmet Serkan Tuncer",
+        "Mut": "Murat Orhan",
+        "Silifke": "Mustafa Turgut",
+        "Tarsus": "Ali Boltaç",
+        "Toroslar": "Abdurrahman Yıldız",
+        "Yenişehir": "Abdullah Özyiğit"
+      }
+    },
+    "34": {
+      "mayor": "Ekrem İmamoğlu",
+      "districts": {
+        "Adalar": "Ali Ercan Akpolat",
+        "Arnavutköy": "Mustafa Candaroğlu",
+        "Ataşehir": "[[Onursal Adıgüzel",
+        "Avcılar": "Utku Caner Çaykara",
+        "Bağcılar": "Abdullah Özdemir",
+        "Bahçelievler": "Hakan Bahadır",
+        "Bakırköy": "Ayşegül Özdemir Ovalıoğlu",
+        "Başakşehir": "[[Yasin Kartoğlu",
+        "Bayrampaşa": "Hasan Mutlu",
+        "Beşiktaş": "[[Rıza Akpolat",
+        "Beykoz": "[[Alaattin Köseler",
+        "Beylikdüzü": "[[Mehmet Murat Çalık",
+        "Beyoğlu": "[[İnan Güney",
+        "Büyükçekmece": "Hasan Akgün",
+        "Çatalca": "Erhan Güzel",
+        "Çekmeköy": "[[Orhan Çerkez",
+        "Esenler": "[[Tevfik Göksu",
+        "Esenyurt": "[[Ahmet Özer (siyasetçi)",
+        "Eyüpsultan": "Mithat Bülent Özmen",
+        "Fatih": "[[Mehmet Ergün Turan",
+        "Gaziosmanpaşa": "Hakan Bahçetepe",
+        "Güngören": "Bünyamin Demir",
+        "Kadıköy": "[[Mesut Kösedağı",
+        "Kâğıthane": "Mevlüt Öztekin",
+        "Kartal": "[[Gökhan Yüksel",
+        "Küçükçekmece": "Kemal Çebi",
+        "Maltepe": "[[Esin Köymen",
+        "Pendik": "[[Ahmet Cin",
+        "Sancaktepe": "Alper Yeğin",
+        "Sarıyer": "Mustafa Oktay Aksu",
+        "Silivri": "Bora Balcıoğlu",
+        "Sultanbeyli": "Ali Tombaş",
+        "Sultangazi": "Abdurrahman Dursun",
+        "Şile": "Özgür Kabadayı",
+        "Şişli": "[[Resul Emrah Şahan",
+        "Tuzla": "Eren Ali Bingöl",
+        "Ümraniye": "[[İsmet Yıldırım",
+        "Üsküdar": "[[Sinem Dedetaş",
+        "Zeytinburnu": "[[Ömer Arısoy"
+      }
+    },
+    "35": {
+      "mayor": "Cemil Tugay",
+      "districts": {
+        "Aliağa": "Serkan Acar",
+        "Balçova": "Onur Yiğit",
+        "Bayındır": "Davut Sakarsu",
+        "Bayraklı": "İrfan Önal",
+        "Bergama": "Tanju Çelik",
+        "Beydağ": "Şakir Başaran",
+        "Bornova": "Ömer Eşki",
+        "Buca": "Görkem Duman",
+        "Çeşme": "[[Lâl Denizli",
+        "Çiğli": "Onur Emrah Yıldız",
+        "Dikili": "Adil Kırgöz",
+        "Foça": "Saniye Fıçı",
+        "Gaziemir": "Ünal Işık",
+        "Güzelbahçe": "Mustafa Günay",
+        "Karabağlar": "Emine Helil İnay Kınay",
+        "Karaburun": "İlkay Girgin Erdoğan",
+        "Karşıyaka": "Behice Yıldız Ünsal",
+        "Kemalpaşa": "Mehmet Türkmen",
+        "Kınık": "Sema Bodur",
+        "Kiraz": "Nasuh Coşkun",
+        "Konak": "[[Nilüfer Çınarlı Mutlu",
+        "Menderes": "İlkay Çiçek",
+        "Menemen": "Aydın Pehlivan",
+        "Narlıdere": "Erman Uzun",
+        "Ödemiş": "Mustafa Turan",
+        "Seferihisar": "İsmail Yetişkin",
+        "Selçuk": "Filiz Ceritoğlu Sengel",
+        "Tire": "Hayati Okuroğlu",
+        "Torbalı": "Övünç Demir",
+        "Urla": "Selçuk Balkan"
+      }
+    },
+    "36": {
+      "mayor": "Ötüken Senger",
+      "districts": {
+        "Akyaka": "Ergüder Toptaş",
+        "Arpaçay": "Zeki Elma",
+        "Digor": "Adem Oyman",
+        "Kağızman": "Mehmet Alkan",
+        "Sarıkamış": "Serdar Kılıç",
+        "Selim": "İlyas Barış Koç",
+        "Susuz": "Oğuz Yantemur",
+        "Kars Merkez": "Ötüken Senger"
+      }
+    },
+    "37": {
+      "mayor": "Hasan Baltacı",
+      "districts": {
+        "Abana": "Seda Oyar",
+        "Ağlı": "Bülent Ergin",
+        "Araç": "Süleyman Yazkan",
+        "Azdavay": "Cevat Taşkan",
+        "Bozkurt": "Muammer Yanık",
+        "Cide": "Nejdet Demir",
+        "Çatalzeytin": "Ahmet Demir",
+        "Daday": "Selahattin Yanık",
+        "Devrekani": "Engin Altıkulaç",
+        "Doğanyurt": "Ahmet Kaya",
+        "Hanönü": "Metin Yamalı",
+        "İhsangazi": "Hayati Sağlık",
+        "İnebolu": "Engin Uzuner",
+        "Küre": "Salih Turan",
+        "Pınarbaşı": "Serkan Arı",
+        "Seydiler": "Mehmet Erdoğan",
+        "Şenpazar": "Cem Çınar",
+        "Taşköprü": "Hüseyin Arslan",
+        "Tosya": "Volkan Kavaklıgil",
+        "Kastamonu Merkez": "Hasan Baltacı"
+      }
+    },
+    "38": {
+      "mayor": "Memduh Büyükkılıç",
+      "districts": {
+        "Akkışla": "Mustafa Dursun",
+        "Bünyan": "Selahattin Metin",
+        "Develi": "Adem Şengül",
+        "Felahiye": "Şeref Güleser",
+        "Hacılar": "Bilal Özdoğan",
+        "İncesu": "Mustafa İlmek",
+        "Kocasinan": "Ahmet Çolakbayrakdar",
+        "Melikgazi": "Hacı Mustafa Palancıoğlu",
+        "Özvatan": "Halit Demir",
+        "Pınarbaşı": "Deniz Yağan",
+        "Sarıoğlan": "Bekir Ayyıldırım",
+        "Sarız": "Ömer Faruk Eroğlu",
+        "Talas": "Mustafa Yalçın",
+        "Tomarza": "Osman Koç",
+        "Yahyalı": "Esat Öztürk",
+        "Yeşilhisar": "Halit Taşyapan"
+      }
+    },
+    "39": {
+      "mayor": "Derya Bulut",
+      "districts": {
+        "Babaeski": "Fırat Yayla",
+        "Demirköy": "Recep Gün",
+        "Kofçaz": "Levent Şenol",
+        "Lüleburgaz": "Murat Gerenli",
+        "Pehlivanköy": "Gündüz Hoşgör",
+        "Pınarhisar": "İhsan Talay",
+        "Vize": "Ercan Özalp",
+        "Kırklareli Merkez": "Derya Bulut"
+      }
+    },
+    "40": {
+      "mayor": "Selahattin Ekicioğlu",
+      "districts": {
+        "Akçakent": "Yılmaz Kılıç",
+        "Akpınar": "Şükrü Turgut",
+        "Boztepe": "Musa Ceylan",
+        "Çiçekdağı": "Hasan Hakanoğlu",
+        "Kaman": "Emre Demirci",
+        "Mucur": "Ali Şahin",
+        "Kırşehir Merkez": "Selahattin Ekicioğlu"
+      }
+    },
+    "41": {
+      "mayor": "Tahir Büyükakın",
+      "districts": {
+        "Başiskele": "Mehmet Yasin Özlü",
+        "Çayırova": "Bünyamin Çiftçi",
+        "Darıca": "Muzaffer Bıyık",
+        "Derince": "Sertif Gökçe",
+        "Dilovası": "Ramazan Ömeroğlu",
+        "Gebze": "Zinnur Büyükgöz",
+        "Gölcük": "Ali Yıldırım Sezer",
+        "İzmit": "Fatma Kaplan Hürriyet",
+        "Kandıra": "Erol Ölmez",
+        "Karamürsel": "Ahmet Çalık",
+        "Kartepe": "Muhammet Mustafa Kocaman",
+        "Körfez": "Şener Söğüt"
+      }
+    },
+    "42": {
+      "mayor": "Uğur İbrahim Altay",
+      "districts": {
+        "Ahırlı": "Ali Üzlük",
+        "Akören": "İsmail Arslan",
+        "Akşehir": "Ahmet Nuri Köksal",
+        "Altınekin": "Fatih Orhan",
+        "Beyşehir": "Adil Bayındır",
+        "Bozkır": "Nazif Karabulut",
+        "Cihanbeyli": "Fırat Kızılkaya",
+        "Çeltik": "Ali Meşe",
+        "Çumra": "Mehmet Aydın",
+        "Derbent": "Hüseyin Ayten",
+        "Derebucak": "Ahmet Kısa",
+        "Doğanhisar": "Ali Öztoklu",
+        "Emirgazi": "Mesut Mertcan",
+        "Ereğli": "Umut Akpınar",
+        "Güneysınır": "Ahmet Demir",
+        "Hadim": "Mehmet Çetiner",
+        "Halkapınar": "Mehmet Vardar",
+        "Hüyük": "Sadık Sefer",
+        "Ilgın": "Ömer Apil",
+        "Kadınhanı": "İrfan Karaca",
+        "Karapınar": "İbrahim Önal",
+        "Karatay": "Hasan Kılca",
+        "Kulu": "Abdurrahim Sertdemir",
+        "Meram": "Mustafa Kavuş",
+        "Sarayönü": "Necati Koç",
+        "Selçuklu": "Ahmet Pekyatırmacı",
+        "Seydişehir": "Hasan Ustaoğlu",
+        "Taşkent": "Mehmet Acar",
+        "Tuzlukçu": "Nurettin Akbuğa",
+        "Yalıhüyük": "Mehmet Ali Yılmaz",
+        "Yunak": "Subhan Günaltay"
+      }
+    },
+    "43": {
+      "mayor": "Eyüp Kahveci",
+      "districts": {
+        "Altıntaş": "Hikmet Tunç",
+        "Aslanapa": "Necati Kulik",
+        "Çavdarhisar": "Halil İbrahim Topbaş",
+        "Domaniç": "Engin Uysal",
+        "Dumlupınar": "Zekeriya Yılmaz",
+        "Emet": "Mustafa Koca",
+        "Gediz": "Necdet Akel",
+        "Hisarcık": "Mustafa Demirtaş",
+        "Pazarlar": "Bilal Demirci",
+        "Simav": "Kübra Tekel Aktulun",
+        "Şaphane": "Lütfi Mutlu",
+        "Tavşanlı": "Ali Kemal Derin",
+        "Kütahya Merkez": "Eyüp Kahveci"
+      }
+    },
+    "44": {
+      "mayor": "Sami Er",
+      "districts": {
+        "Akçadağ": "Hasan Ulutaş",
+        "Arapgir": "Haluk Cömertoğlu",
+        "Arguvan": "Ersoy Eren",
+        "Battalgazi": "Bayram Taşkın",
+        "Darende": "Alican Bozkurt",
+        "Doğanşehir": "Memet Bayram",
+        "Doğanyol": "Hakan Bay",
+        "Hekimhan": "Mehmet Şerif Yıldırım",
+        "Kale": "İhsan Özbay",
+        "Kuluncak": "Erhan Cengiz",
+        "Pütürge": "Mikail Sülük",
+        "Yazıhan": "Abdulvahap Göçer",
+        "Yeşilyurt": "İlhan Geçit"
+      }
+    },
+    "45": {
+      "mayor": "Ferdi Zeyrek",
+      "districts": {
+        "Ahmetli": "Fuat Mintaş",
+        "Akhisar": "[[Besim Dutlulu",
+        "Alaşehir": "Ahmet Öküzcüoğlu",
+        "Demirci": "Erkan Kara",
+        "Gölmarmara": "Cem Aykan",
+        "Gördes": "İbrahim Büke",
+        "Kırkağaç": "Üstün Dönmez",
+        "Köprübaşı": "Fatih Taşlı",
+        "Kula": "Hikmet Dönmez",
+        "Salihli": "Mazlum Nurlu",
+        "Sarıgöl": "Tahsin Akdeniz",
+        "Saruhanlı": "Ekrem Cıllı",
+        "Selendi": "Murat Daban",
+        "Soma": "Sercan Okur",
+        "Şehzadeler": "[[Gülşah Durbay",
+        "Turgutlu": "Çetin Akın",
+        "Yunusemre": "Musa Semih Balaban"
+      }
+    },
+    "46": {
+      "mayor": "Fırat Görgel",
+      "districts": {
+        "Afşin": "Koray Kıraç",
+        "Andırın": "Ahmet Sinan Gökşen",
+        "Çağlayancerit": "Yemliha Göktaş",
+        "Dulkadiroğlu": "Mehmet Akpınar",
+        "Ekinözü": "Harun Vicdan",
+        "Elbistan": "Erkan Gürbüz",
+        "Göksun": "Selim Cüce",
+        "Nurhak": "İlhami Bozan",
+        "Onikişubat": "Hanifi Toptaş",
+        "Pazarcık": "Haydar İkizer",
+        "Türkoğlu": "Mehmet Karaca"
+      }
+    },
+    "47": {
+      "mayor": "Ahmet Türk",
+      "districts": {
+        "Artuklu": "Mehmet Ali Amak",
+        "Dargeçit": "Asya Gezer",
+        "Derik": "Songül Özbahçeci",
+        "Kızıltepe": "Zeyni İpek",
+        "Mazıdağı": "Kudret Uçuk",
+        "Midyat": "Veysi Şahin",
+        "Nusaybin": "Gülbin Şahin Dağhan",
+        "Ömerli": "Hüsamettin Altındağ",
+        "Savur": "Engin Uğur Hamidi",
+        "Yeşilli": "Hayrettin Demir"
+      }
+    },
+    "48": {
+      "mayor": "[[Ahmet Aras (siyasetçi)",
+      "districts": {
+        "Bodrum": "Tamer Mandalinci",
+        "Dalaman": "Sezer Durmuş",
+        "Datça": "Aytaç Kurt",
+        "Fethiye": "Alim Karaca",
+        "Kavaklıdere": "Mehmet Demir",
+        "Köyceğiz": "Ali Erdoğan",
+        "Marmaris": "Acar Ünlü",
+        "Menteşe": "Gonca Köksal",
+        "Milas": "Fevzi Topuz",
+        "Ortaca": "Evren Tezcan",
+        "Seydikemer": "Bayram Önder Akdenizli",
+        "Ula": "Mehmet Caner",
+        "Yatağan": "Mesut Günay"
+      }
+    },
+    "49": {
+      "mayor": "Sırrı Söylemez",
+      "districts": {
+        "Bulanık": "Aryan Doğan",
+        "Hasköy": "Cemal Orbay",
+        "Korkut": "Haşim Arık",
+        "Malazgirt": "Ahmet Kenan Türker",
+        "Varto": "Giyasettin Aydemir",
+        "Muş Merkez": "Sırrı Söylemez"
+      }
+    },
+    "50": {
+      "mayor": "Rasim Arı",
+      "districts": {
+        "Acıgöl": "Mehmet Eroğlu",
+        "Avanos": "Mustafa Kenan Sarıtaş",
+        "Derinkuyu": "Taner İnce",
+        "Gülşehir": "Erkan Çiftci",
+        "Hacıbektaş": "Ali Kaim",
+        "Kozaklı": "Sefer Neslihanoğlu",
+        "Ürgüp": "Ali Ertuğrul Bul",
+        "Nevşehir Merkez": "Rasim Arı"
+      }
+    },
+    "51": {
+      "mayor": "Emrah Özdemir",
+      "districts": {
+        "Altunhisar": "Neşet Doygun",
+        "Bor": "Serkan Baran",
+        "Çamardı": "Ali Pınar",
+        "Çiftlik": "Arif Çakıl",
+        "Ulukışla": "Ali Uğurlu",
+        "Niğde Merkez": "Emrah Özdemir"
+      }
+    },
+    "52": {
+      "mayor": "[[Hilmi Güler",
+      "districts": {
+        "Akkuş": "İsa Demirci",
+        "Altınordu": "Ulaş Tepe",
+        "Aybastı": "İzzet Gündoğar",
+        "Çamaş": "Leyla Çıtır",
+        "Çatalpınar": "Ahmet Özay",
+        "Çaybaşı": "Mesut Karayiğit",
+        "Fatsa": "İbrahim Etem Kibar",
+        "Gölköy": "Fikri Uludağ",
+        "Gülyalı": "Medet Sipahi",
+        "Gürgentepe": "Cemil Çoşkun",
+        "İkizce": "Osman Kaygı",
+        "Kabadüz": "Yener Kaya",
+        "Kabataş": "Bülent Güney",
+        "Korgan": "Sait Korgan",
+        "Kumru": "Yusuf Yalçuva",
+        "Mesudiye": "Cengiz Koçyiğit",
+        "Perşembe": "Cihat Albayrak",
+        "Ulubey": "İsa Türkcan",
+        "Ünye": "Hüseyin Tavlı"
+      }
+    },
+    "53": {
+      "mayor": "Rahmi Metin",
+      "districts": {
+        "Ardeşen": "Enver Atagün",
+        "Çamlıhemşin": "Ömer Altun",
+        "Çayeli": "İsmail Hakkı Çiftçi",
+        "Derepazarı": "Şaban Kalça",
+        "Fındıklı": "Ercüment Şahin Çervatoğlu",
+        "Güneysu": "Rıfat Özer",
+        "Hemşin": "Halim Kazım Bekar",
+        "İkizdere": "Abdi Ekşi",
+        "İyidere": "Saffet Mete",
+        "Kalkandere": "Mehmet Yılmaz",
+        "Pazar": "Neşet Çakır",
+        "Rize Merkez": "Rahmi Metin"
+      }
+    },
+    "54": {
+      "mayor": "Yusuf Alemdar",
+      "districts": {
+        "Adapazarı": "Mutlu Işıksu",
+        "Akyazı": "Bilal Soykan",
+        "Arifiye": "İsmail Karakullukçu",
+        "Erenler": "Şenol Dinç",
+        "Ferizli": "Mehmet Ata",
+        "Geyve": "Selçuk Yıldız",
+        "Hendek": "İrfan Püsküllü",
+        "Karapürçek": "Mehmet Murat Çoruhlu",
+        "Karasu": "İshak Sarı",
+        "Kaynarca": "Kadir Yazgan",
+        "Kocaali": "Turan Yüzücü",
+        "Pamukova": "Fatih Akın",
+        "Sapanca": "Nihat Arda Şahin",
+        "Serdivan": "Osman Çelik",
+        "Söğütlü": "Selçuk Kurt",
+        "Taraklı": "İbrahim Pilavcı"
+      }
+    },
+    "55": {
+      "mayor": "Halit Doğan",
+      "districts": {
+        "19 Mayıs": "Osman Topaloğlu",
+        "Alaçam": "Ramazan Özdemir",
+        "Asarcık": "Şerif Kılağuz",
+        "Atakum": "Serhat Türkel",
+        "Ayvacık": "Refahittin Şencan",
+        "Bafra": "Hamit Kılıç",
+        "Canik": "İbrahim Sandıkçı",
+        "Çarşamba": "Hüseyin Dündar",
+        "Havza": "Murat İkiz",
+        "İlkadım": "İhsan Kurnaz",
+        "Kavak": "Şerif Ün",
+        "Ladik": "Adnan Topal",
+        "Salıpazarı": "Refaettin Karaca",
+        "Tekkeköy": "Mustafa Candal",
+        "Terme": "Şenol Kul",
+        "Vezirköprü": "Murat Gül",
+        "Yakakent": "Şerafettin Aydoğdu"
+      }
+    },
+    "56": {
+      "mayor": "Sofya Alağaş",
+      "districts": {
+        "Baykan": "Ekrem Erdem",
+        "Eruh": "Cevher Çiftçi",
+        "Kurtalan": "Ali Rıza Bingöl",
+        "Pervari": "Teyyar Özcan",
+        "Şirvan": "Necat Cellek",
+        "Tillo": "İdham Aydın",
+        "Siirt Merkez": "Sofya Alağaş"
+      }
+    },
+    "57": {
+      "mayor": "Metin Gürbüz",
+      "districts": {
+        "Ayancık": "Hayrettin Kaya",
+        "Boyabat": "Hasan Kara",
+        "Dikmen": "Adnan Acar",
+        "Durağan": "Necmettin Ermiş",
+        "Erfelek": "Mehmet Uzun",
+        "Gerze": "Osman Belovacıklı",
+        "Saraydüzü": "Ferdi Canoğlu",
+        "Türkeli": "Veysel Şahin",
+        "Sinop Merkez": "Metin Gürbüz"
+      }
+    },
+    "58": {
+      "mayor": "Adem Uzun",
+      "districts": {
+        "Akıncılar": "Murat Sevinç",
+        "Altınyayla": "Sezai Subaşı",
+        "Divriği": "Cihan Deniz Akbaş",
+        "Doğanşar": "Hasan Hüseyin Karataş",
+        "Gemerek": "Sezai Çelikten",
+        "Gölova": "Tevfik Ayan",
+        "Gürün": "Nami Çiftçi",
+        "Hafik": "Habip Görler",
+        "İmranlı": "Ali Ürek",
+        "Kangal": "Mehmet Öztürk",
+        "Koyulhisar": "Bora Karakullukcu",
+        "Suşehri": "Ahmet Ayhan Kayaoğlu",
+        "Şarkışla": "Kasım Gültekin",
+        "Ulaş": "Turan İlbey",
+        "Yıldızeli": "Yaşar Göktaş",
+        "Zara": "Fatih Çelik",
+        "Sivas Merkez": "Adem Uzun"
+      }
+    },
+    "59": {
+      "mayor": "Candan Yüceer",
+      "districts": {
+        "Çerkezköy": "Vahap Akay",
+        "Çorlu": "Ahmet Sarıkurt",
+        "Ergene": "Müge Yıldız Topak",
+        "Hayrabolu": "Tuncer Başoğlu",
+        "Kapaklı": "Mustafa Çetin",
+        "Malkara": "Nergiz Karaağaçlı Öztürk",
+        "Marmaraereğlisi": "Mustafa Onur Bozkurter",
+        "Muratlı": "Varol Türel",
+        "Saray": "Abdül Taşyasan",
+        "Süleymanpaşa": "Volkan Nallar",
+        "Şarköy": "Alpay Var"
+      }
+    },
+    "60": {
+      "mayor": "Mehmet Kemal Yazıcıoğlu",
+      "districts": {
+        "Almus": "Bekir Özer",
+        "Artova": "Ali Güner",
+        "Başçiftlik": "Şaban Bolat",
+        "Erbaa": "Ertuğrul Karagöl",
+        "Niksar": "Semih Tepebaşı",
+        "Pazar": "Şerafettin Pervanlar",
+        "Reşadiye": "Ergül Ünal",
+        "Sulusaray": "Davut Kılıç",
+        "Turhal": "Mehmet Erdem Ural",
+        "Yeşilyurt": "Muhsin Yılmaz",
+        "Zile": "Şükrü Sargın",
+        "Tokat Merkez": "Mehmet Kemal Yazıcıoğlu"
+      }
+    },
+    "61": {
+      "mayor": "Ahmet Metin Genç",
+      "districts": {
+        "Akçaabat": "Osman Nuri Ekim",
+        "Araklı": "Hüseyin Avni Coşkun Çebi",
+        "Arsin": "Hamza Bilgin",
+        "Beşikdüzü": "Burhan Cahit Erdem",
+        "Çarşıbaşı": "Ahmet Keleş",
+        "Çaykara": "Hanefi Tok",
+        "Dernekpazarı": "Mehmet Aşık",
+        "Düzköy": "Selim Çelenk",
+        "Hayrat": "Mehmet Nuhoğlu",
+        "Köprübaşı": "Ali Aydın",
+        "Maçka": "Koray Koçhan",
+        "Of": "Salim Salih Sarıalioğlu",
+        "Ortahisar": "Ahmet Kaya",
+        "Sürmene": "Hüseyin Azizoğlu",
+        "Şalpazarı": "Refik Kurukız",
+        "Tonya": "Osman Beşel",
+        "Vakfıkebir": "Fuat Koçal",
+        "Yomra": "Mustafa Bıyık"
+      }
+    },
+    "62": {
+      "mayor": "Cevdet Konak",
+      "districts": {
+        "Çemişgezek": "İbrahim Enes Somyürek",
+        "Hozat": "Aydın Kaya",
+        "Mazgirt": "Ümit Tayhava",
+        "Nazımiye": "Ali Emrah Tekin",
+        "Ovacık": "Mustafa Sarıgül",
+        "Pertek": "Recai Vural",
+        "Pülümür": "Müslüm Tosun",
+        "Tunceli Merkez": "Cevdet Konak"
+      }
+    },
+    "63": {
+      "mayor": "Mehmet Kasım Gülpınar",
+      "districts": {
+        "Akçakale": "Abdülhakim Ayhan",
+        "Birecik": "Mehmet Begit",
+        "Bozova": "Aygül Kapıkayalı",
+        "Ceylanpınar": "Uğur Kahraman",
+        "Eyyübiye": "[[Mehmet Kuş",
+        "Halfeti": "Mehmet Karayılan",
+        "Haliliye": "Mehmet Canpolat",
+        "Harran": "Mahmut Özyavuz",
+        "Hilvan": "Serhan Paydaş",
+        "Karaköprü": "[[Nihat Çiftçi",
+        "Siverek": "Ali Murat Bucak",
+        "Suruç": "Ayten Kaya",
+        "Viranşehir": "Serhat Dicle İnan"
+      }
+    },
+    "64": {
+      "mayor": "Özkan Yalım",
+      "districts": {
+        "Banaz": "Zafer Arpacı",
+        "Eşme": "Yılmaz Tozan",
+        "Karahallı": "Ramazan Karakaya",
+        "Sivaslı": "Bahri Azatçam",
+        "Ulubey": "Veli Koçlu",
+        "Uşak Merkez": "Özkan Yalım"
+      }
+    },
+    "65": {
+      "mayor": "Abdullah Zeydan",
+      "districts": {
+        "Bahçesaray": "Ayvaz Hazir",
+        "Başkale": "Şengül Polat",
+        "Çaldıran": "Hatice Atabay Gündoğdu",
+        "Çatak": "Reşat Eraslan",
+        "Edremit": "Rabia Başak Koç",
+        "Erciş": "Baran Bilici",
+        "Gevaş": "Ruknettin Hakan",
+        "Gürpınar": "Mehmet Tahir Ertaş",
+        "İpekyolu": "Cevdet Altındağ",
+        "Muradiye": "Hediye Sayiner",
+        "Özalp": "Sakine Kutpınar",
+        "Saray": "Davut Acar",
+        "Tuşba": "Hanım Akkoş"
+      }
+    },
+    "66": {
+      "mayor": "[[Kazım Arslan (1959 doğumlu siyasetçi)",
+      "districts": {
+        "Akdağmadeni": "Nezih Yalçın",
+        "Aydıncık": "Mustafa Tekçam",
+        "Boğazlıyan": "Gökhan Coşar",
+        "Çandır": "Ertan Eroğlu",
+        "Çayıralan": "Ahmet Kaygısız",
+        "Çekerek": "Üzeyir İnce",
+        "Kadışehri": "Davut Karadavut",
+        "Saraykent": "Ahmet Köroğlu",
+        "Sarıkaya": "Osman Gözan",
+        "Sorgun": "Mustafa Erkut Ekinci",
+        "Şefaatli": "Zeki Bozkurt",
+        "Yenifakılı": "Musa Sarıaslan",
+        "Yerköy": "Fatih Arslan",
+        "Yozgat Merkez": "[[Kazım Arslan (1959 doğumlu siyasetçi)"
+      }
+    },
+    "67": {
+      "mayor": "Tahsin Erdem",
+      "districts": {
+        "Alaplı": "Nuri Tekin",
+        "Çaycuma": "Bülent Kantarcı",
+        "Devrek": "[[Özcan Ulupınar",
+        "Gökçebey": "Vedat Öztürk",
+        "Ereğli": "Halil Posbıyık<ref>{{Web kaynağı",
+        "Kilimli": "Kamil Altun",
+        "Kozlu": "Altuğ Dökmeci",
+        "Zonguldak Merkez": "Tahsin Erdem"
+      }
+    },
+    "68": {
+      "mayor": "Evren Dinçer",
+      "districts": {
+        "Ağaçören": "Kemal Salman",
+        "Eskil": "Mustafa Zavlak",
+        "Gülağaç": "Doğan Başbuğ",
+        "Güzelyurt": "Ünal Demircioğlu",
+        "Ortaköy": "Ahmet Koyuncu",
+        "Sarıyahşi": "Doğan Mutlu",
+        "Sultanhanı": "Fahri Solak",
+        "Aksaray Merkez": "Evren Dinçer"
+      }
+    },
+    "69": {
+      "mayor": "Mete Memiş",
+      "districts": {
+        "Aydıntepe": "Haşim Şentürk",
+        "Demirözü": "Arslan Gürer",
+        "Bayburt Merkez": "Mete Memiş"
+      }
+    },
+    "70": {
+      "mayor": "Savaş Kalaycı",
+      "districts": {
+        "Ayrancı": "Yüksel Büyükkarcı",
+        "Başyayla": "Abdülkadir Ateş",
+        "Ermenek": "Mustafa Bozcu",
+        "Kazımkarabekir": "Durmuş Demir",
+        "Sarıveliler": "Mehmet Ali Yılmaz",
+        "Karaman Merkez": "Savaş Kalaycı"
+      }
+    },
+    "71": {
+      "mayor": "Ahmet Önal",
+      "districts": {
+        "Bahşılı": "Halil İbrahim Bişkin",
+        "Balışeyh": "Hilmi Şen",
+        "Çelebi": "Yaşar Erdemir",
+        "Delice": "Yılmaz Uyan",
+        "Karakeçili": "Hüseyin Özçelik",
+        "Keskin": "Ekmel Cönger",
+        "Sulakyurt": "Seyfettin Çetiner",
+        "Yahşihan": "Ahmet Sungur",
+        "Kırıkkale Merkez": "Ahmet Önal"
+      }
+    },
+    "72": {
+      "mayor": "Gülüstan Sönük",
+      "districts": {
+        "Beşiri": "Alpaslan Karabulut",
+        "Gercüş": "Gündüz Günaydın",
+        "Hasankeyf": "Hamit Tutuş",
+        "Kozluk": "Mehmet Veysi Işık",
+        "Sason": "İrfan Demir",
+        "Batman Merkez": "Gülüstan Sönük"
+      }
+    },
+    "73": {
+      "mayor": "Mehmet Yarka",
+      "districts": {
+        "Beytüşşebap": "Kamil Dürmüş",
+        "Cizre": "Güler Yerbasan",
+        "Güçlükonak": "Selahattin Aktuğ",
+        "İdil": "Türkan Kayır",
+        "Silopi": "Jiyan Ormanlı",
+        "Uludere": "Gürgin Ürek",
+        "Şırnak Merkez": "Mehmet Yarka"
+      }
+    },
+    "74": {
+      "mayor": "Muhammet Rıza Yalçınkaya",
+      "districts": {
+        "Amasra": "Recai Çakır",
+        "Kurucaşile": "Uğur Güneş",
+        "Ulus": "Hasan Hüseyin Uzun",
+        "Bartın Merkez": "Muhammet Rıza Yalçınkaya"
+      }
+    },
+    "75": {
+      "mayor": "Faruk Demir",
+      "districts": {
+        "Çıldır": "Kemal Yakup Azizoğlu",
+        "Damal": "Kemal Çamliyurt",
+        "Göle": "Gökhan Budak",
+        "Hanak": "Erdal Kurukaya",
+        "Posof": "Erdem Demirci",
+        "Ardahan Merkez": "Faruk Demir"
+      }
+    },
+    "76": {
+      "mayor": "Mehmet Nuri Güneş",
+      "districts": {
+        "Aralık": "Mustafa Güzelkaya",
+        "Karakoyunlu": "Bayram Ali Ballı",
+        "Tuzluca": "Cemal Kurnaz<ref>{{Web kaynağı",
+        "Iğdır Merkez": "Mehmet Nuri Güneş"
+      }
+    },
+    "77": {
+      "mayor": "Mehmet Gürel",
+      "districts": {
+        "Altınova": "Yasemin Fazlaca",
+        "Armutlu": "Cengiz Arslan",
+        "Çınarcık": "Avni Kurt",
+        "Çiftlikköy": "Adil Yele",
+        "Termal": "Hüseyin Sinan Acar",
+        "Yalova Merkez": "Mehmet Gürel"
+      }
+    },
+    "78": {
+      "mayor": "Özkan Çetinkaya",
+      "districts": {
+        "Eflani": "Hüsnü Akın",
+        "Eskipazar": "Serkan Cıva",
+        "Ovacık": "Ahmet Şahin",
+        "Safranbolu": "Elif Köse",
+        "Yenice": "Şekip Sertaş Karakaş",
+        "Karabük Merkez": "Özkan Çetinkaya"
+      }
+    },
+    "79": {
+      "mayor": "Hakan Bilecen",
+      "districts": {
+        "Elbeyli": "İsmail Kördeve",
+        "Musabeyli": "Mehmet Ölmez",
+        "Polateli": "Ali Koyuncu",
+        "Kilis Merkez": "Hakan Bilecen"
+      }
+    },
+    "80": {
+      "mayor": "İbrahim Çenet",
+      "districts": {
+        "Bahçe": "Zeynel Mete Kadıoğlu",
+        "Düziçi": "Mustafa İba",
+        "Hasanbeyli": "Şevket Yumrutepe",
+        "Kadirli": "Mustafa Mert Olcar",
+        "Sumbas": "Zeki Demiroğlu",
+        "Toprakkale": "Bekirhan Uyutmaz",
+        "Osmaniye Merkez": "İbrahim Çenet"
+      }
+    },
+    "81": {
+      "mayor": "Faruk Özlü",
+      "districts": {
+        "Akçakoca": "Fikret Albayrak",
+        "Cumayeri": "Mustafa Koloğlu",
+        "Çilimli": "Yılmaz Yıldız",
+        "Gölyaka": "Muzaffer Coşkun",
+        "Gümüşova": "Kenan Sübekci",
+        "Kaynaşlı": "Efdal Altundal",
+        "Yığılca": "Selami Savaş",
+        "Düzce Merkez": "Faruk Özlü"
+      }
+    },
+    "02": {
+      "mayor": "Abdurrahman Tutdere",
+      "districts": {
+        "Besni": "Reşit Alkan",
+        "Çelikhan": "Mahmut Şahin",
+        "Gerger": "Erkan Aksoy",
+        "Gölbaşı": "İskender Yıldırım",
+        "Kâhta": "Memet Can Hallaç",
+        "Samsat": "Halil Fırat",
+        "Sincik": "Mehmet Korkut",
+        "Tut": "Ercan Öncebe",
+        "Adıyaman Merkez": "Abdurrahman Tutdere"
+      }
+    },
+    "04": {
+      "mayor": "Hazal Aras",
+      "districts": {
+        "Diyadin": "Adnan Doğan",
+        "Doğubayazıt": "Kenan Alkan",
+        "Eleşkirt": "Ramazan Yakut",
+        "Hamur": "İsmet Aslan",
+        "Patnos": "Abdulhalık Taşkın",
+        "Taşlıçay": "Mehmet Ali Budak",
+        "Tutak": "Fevzi Sayan",
+        "Ağrı Merkez": "Hazal Aras"
+      }
+    },
+    "05": {
+      "mayor": "Turgay Sevindi",
+      "districts": {
+        "Göynücek": "Kemal Şahin",
+        "Gümüşhacıköy": "Zehra Özyol",
+        "Hamamözü": "Cihan Demir",
+        "Merzifon": "Alp Kargı",
+        "Suluova": "Rifat Uzun",
+        "Taşova": "Ömer Özalp",
+        "Amasya Merkez": "Turgay Sevindi"
+      }
+    },
+    "07": {
+      "mayor": "Muhittin Böcek",
+      "districts": {
+        "Akseki": "İlkay Akca",
+        "Aksu": "İsa Yıldırım",
+        "Alanya": "Osman Tarık Özçelik",
+        "Demre": "Fahri Duran",
+        "Döşemealtı": "Menderes Dal",
+        "Elmalı": "Halil Öztürk",
+        "Finike": "Mustafa Geyikçi",
+        "Gazipaşa": "Mehmet Ali Yılmaz",
+        "Gündoğmuş": "Ali Gülen",
+        "İbradı": "Hatice Sekmen",
+        "Kaş": "Erol Demirhan",
+        "Kemer": "Necati Topaloğlu",
+        "Kepez": "Mesut Kocagöz",
+        "Konyaaltı": "Cem Kotan",
+        "Korkuteli": "Saniye Caran",
+        "Kumluca": "Mesut Avcıoğlu",
+        "Manavgat": "[[Niyazi Nefi Kara",
+        "Muratpaşa": "Ümit Uysal",
+        "Serik": "Kadir Kumbul"
+      }
+    },
+    "08": {
+      "mayor": "Bilgehan Erdem",
+      "districts": {
+        "Ardanuç": "Emrah Yılmaz",
+        "Arhavi": "Turgay Ataselim",
+        "Borçka": "Ercan Orhan",
+        "Hopa": "Utku Cihan",
+        "Kemalpaşa": "Erhan Yılmaz",
+        "Murgul": "Mehmet Yıldırım",
+        "Şavşat": "Durmuş Aydın",
+        "Yusufeli": "Barış Demirci",
+        "Artvin Merkez": "Bilgehan Erdem"
+      }
+    },
+    "01": {
+      "mayor": "Zeydan Karalar",
+      "districts": {
+        "Aladağ": "Kemal Özdemir",
+        "Ceyhan": "Kadir Aydar",
+        "Çukurova": "Emrah Kozay",
+        "Feke": "Cömert Özen",
+        "İmamoğlu": "Kasım Karaköse",
+        "Karaisalı": "Bekir Şimşek",
+        "Karataş": "Ali Bedrettin Karataş",
+        "Kozan": "Mustafa Atlı",
+        "Pozantı": "Ali Avan",
+        "Saimbeyli": "Mahmut Dal",
+        "Sarıçam": "Bilal Uludağ",
+        "Seyhan": "[[Oya Tekin",
+        "Tufanbeyli": "Ahmet Aktürk",
+        "Yumurtalık": "Erdinç Altıok",
+        "Yüreğir": "Ali Demirçalı"
+      }
+    },
+    "03": {
+      "mayor": "Burcu Köksal",
+      "districts": {
+        "Başmakçı": "Selçuk Gönüllü",
+        "Bayat": "Halil İbrahim Bodur",
+        "Bolvadin": "Devriş Aynacı",
+        "Çay": "Yaşar Kemal Kantartopu",
+        "Çobanlar": "Ali Altuntaş",
+        "Dazkırı": "Fatih Çiçek",
+        "Dinar": "Veysel Topçu",
+        "Emirdağ": "Serkan Koyuncu",
+        "Evciler": "Berrin Uğurlu",
+        "Hocalar": "Ali Arslan",
+        "İhsaniye": "Emine Gökçe",
+        "İscehisar": "Seyhan Kılınçarslan",
+        "Kızılören": "Ali Erol",
+        "Sandıklı": "Adnan Öztaş",
+        "Sinanpaşa": "Tolga Yıldırım",
+        "Sultandağı": "Mehmet Aldırmaz",
+        "Şuhut": "Muhittin Özaşkın",
+        "Afyonkarahisar Merkez": "Burcu Köksal"
+      }
+    },
+    "09": {
+      "mayor": "Özlem Çerçioğlu",
+      "districts": {
+        "Bozdoğan": "Mustafa Galip Özel",
+        "Buharkent": "Mehmet Erol",
+        "Çine": "Mehmet Kıvrak",
+        "Didim": "Hatice Gençay",
+        "Efeler": "Anıl Yetişkin",
+        "Germencik": "Burak Zencirci",
+        "İncirliova": "Aytekin Kaya",
+        "Karacasu": "Mustafa Büyükyapıcı",
+        "Karpuzlu": "Hilmi Dönmez",
+        "Koçarlı": "Özgür Arıcı",
+        "Köşk": "Nuri Güler",
+        "Kuşadası": "Ömer Günel",
+        "Kuyucak": "Uğur Doğanca",
+        "Nazilli": "Ertuğrul Tetik",
+        "Söke": "Mustafa İberya Arıkan",
+        "Sultanhisar": "Osman Yıldırımkaya",
+        "Yenipazar": "Malik Ercan"
+      }
+    },
+    "06": {
+      "mayor": "Mansur Yavaş",
+      "districts": {
+        "Akyurt": "Hilal Ayık",
+        "Altındağ": "Veysel Tiryaki",
+        "Ayaş": "İzzet Demircioğlu",
+        "Balâ": "Ahmet Buran",
+        "Beypazarı": "Özer Kasap",
+        "Çamlıdere": "Adem Ceylan",
+        "Çankaya": "Hüseyin Can Güner",
+        "Çubuk": "Baki Demirbaş",
+        "Elmadağ": "Adem Barış Aşkın",
+        "Etimesgut": "Erdal Beşikcioğlu",
+        "Evren": "Hüsamettin Ünsal",
+        "Gölbaşı": "Yakup Odabaşı",
+        "Güdül": "Mehmet Doğanay",
+        "Haymana": "Levent Koç",
+        "Kahramankazan": "Selim Çırpanoğlu",
+        "Kalecik": "Satılmış Karakoç",
+        "Keçiören": "Mesut Özarslan{{efn",
+        "Kızılcahamam": "Süleyman Acar",
+        "Mamak": "Veli Gündüz Şahin",
+        "Nallıhan": "Ertunç Güngör",
+        "Polatlı": "Mürsel Yıldızkaya",
+        "Pursaklar": "Ertuğrul Çetin",
+        "Sincan": "Murat Ercan",
+        "Şereflikoçhisar": "Mustafa Koçak",
+        "Yenimahalle": "Fethi Yaşar"
+      }
+    }
+  }
+}
