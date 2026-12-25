@@ -1,8 +1,8 @@
 {
   "modName": "Türkiye Real Data Paketi (2024-2026)",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "author": "KÜRSÜ Topluluk & Wikipedia Verisi",
-  "description": "20 gerçek siyasi parti, 67. Hükûmet kabine bakanları, 81 il ve 973 ilçe belediye başkanını içeren resmi Real Data v2 paketi.",
+  "description": "22 siyasi parti (Yeni Parti ve Yeni Yol dahil), 14 gerçek MYK kurmayı, 67. Hükûmet bakanları ve gölge kabine, 81 il ve 973 ilçe belediye başkanını içeren Real Data v2 paketi.",
   "parties": [
     {
       "id": "rival-akp",
@@ -10,8 +10,8 @@
       "shortName": "AKP",
       "color": "#F59E0B",
       "leaderName": "Recep Tayyip Erdoğan",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/AK_Parti_logo.svg/240px-AK_Parti_logo.svg.png",
-      "initialVoteShare": 30.5,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/akp.png",
+      "initialVoteShare": 28.6,
       "strongholdRegions": [
         "İç Anadolu",
         "Karadeniz"
@@ -29,9 +29,9 @@
       "name": "Cumhuriyet Halk Partisi",
       "shortName": "CHP",
       "color": "#EF4444",
-      "leaderName": "Özgür Özel",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/CHP_logo.svg/240px-CHP_logo.svg.png",
-      "initialVoteShare": 31.2,
+      "leaderName": "Kemal Kılıçdaroğlu",
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/chp.png",
+      "initialVoteShare": 24.3,
       "strongholdRegions": [
         "Ege",
         "Marmara",
@@ -43,7 +43,7 @@
         "nationalism": 48,
         "foreignPolicy": 28
       },
-      "tagline": "Sosyal demokrat, cumhuriyetçi ve büyükşehir belediyelerinde güçlü ana muhalefet."
+      "tagline": "Sosyal demokrat, cumhuriyetçi ve köklü ana muhalefet partisi."
     },
     {
       "id": "rival-bvp",
@@ -51,8 +51,8 @@
       "shortName": "MHP",
       "color": "#0EA5E9",
       "leaderName": "Devlet Bahçeli",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/MHP_logo.svg/240px-MHP_logo.svg.png",
-      "initialVoteShare": 8.8,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/mhp.png",
+      "initialVoteShare": 8.5,
       "strongholdRegions": [
         "İç Anadolu",
         "Akdeniz"
@@ -71,8 +71,8 @@
       "shortName": "İYİ",
       "color": "#38BDF8",
       "leaderName": "Müsavat Dervişoğlu",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/IYI_Parti_logo.svg/240px-IYI_Parti_logo.svg.png",
-      "initialVoteShare": 5.4,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/iyi.png",
+      "initialVoteShare": 4.8,
       "strongholdRegions": [
         "Marmara",
         "Ege"
@@ -91,8 +91,8 @@
       "shortName": "DEM",
       "color": "#8B5CF6",
       "leaderName": "Tuncer Bakırhan",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/DEM_Parti_logo.svg/240px-DEM_Parti_logo.svg.png",
-      "initialVoteShare": 8.6,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/dem.png",
+      "initialVoteShare": 8.1,
       "strongholdRegions": [
         "Güneydoğu Anadolu",
         "Doğu Anadolu"
@@ -111,8 +111,8 @@
       "shortName": "ZP",
       "color": "#DC2626",
       "leaderName": "Ümit Özdağ",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Zafer_Partisi_logo.svg/240px-Zafer_Partisi_logo.svg.png",
-      "initialVoteShare": 3.4,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/zafer.png",
+      "initialVoteShare": 3.1,
       "strongholdRegions": [
         "Marmara",
         "İç Anadolu"
@@ -131,8 +131,8 @@
       "shortName": "YRP",
       "color": "#16A34A",
       "leaderName": "Fatih Erbakan",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Yeniden_Refah_Partisi_logo.svg/240px-Yeniden_Refah_Partisi_logo.svg.png",
-      "initialVoteShare": 4.8,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/yrp.png",
+      "initialVoteShare": 4.2,
       "strongholdRegions": [
         "İç Anadolu",
         "Doğu Anadolu",
@@ -152,8 +152,8 @@
       "shortName": "TİP",
       "color": "#B91C1C",
       "leaderName": "Erkan Baş",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/T%C3%BCrkiye_%C4%B0%C5%9F%C3%A7i_Partisi_logo.svg/240px-T%C3%BCrkiye_%C4%B0%C5%9F%C3%A7i_Partisi_logo.svg.png",
-      "initialVoteShare": 1.9,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/tip.png",
+      "initialVoteShare": 1.7,
       "strongholdRegions": [
         "Marmara",
         "Ege"
@@ -172,7 +172,8 @@
       "shortName": "A",
       "color": "#0D9488",
       "leaderName": "Yavuz Ağıralioğlu",
-      "initialVoteShare": 1.8,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/anahtar.png",
+      "initialVoteShare": 1.6,
       "strongholdRegions": [
         "Karadeniz",
         "İç Anadolu"
@@ -191,7 +192,8 @@
       "shortName": "SP",
       "color": "#E11D48",
       "leaderName": "Mahmut Arıkan",
-      "initialVoteShare": 1.3,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/saadet.png",
+      "initialVoteShare": 1.1,
       "strongholdRegions": [
         "İç Anadolu"
       ],
@@ -209,7 +211,8 @@
       "shortName": "DEVA",
       "color": "#0284C7",
       "leaderName": "Ali Babacan",
-      "initialVoteShare": 1.2,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/deva.png",
+      "initialVoteShare": 1,
       "strongholdRegions": [
         "Marmara"
       ],
@@ -227,7 +230,8 @@
       "shortName": "BBP",
       "color": "#991B1B",
       "leaderName": "Mustafa Destici",
-      "initialVoteShare": 1.1,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/bbp.png",
+      "initialVoteShare": 1,
       "strongholdRegions": [
         "İç Anadolu"
       ],
@@ -245,7 +249,8 @@
       "shortName": "GP",
       "color": "#22C55E",
       "leaderName": "Ahmet Davutoğlu",
-      "initialVoteShare": 0.7,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/gelecek.png",
+      "initialVoteShare": 0.6,
       "strongholdRegions": [
         "İç Anadolu"
       ],
@@ -263,7 +268,8 @@
       "shortName": "MP",
       "color": "#2563EB",
       "leaderName": "Muharrem İnce",
-      "initialVoteShare": 0.9,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/memleket.png",
+      "initialVoteShare": 0.8,
       "strongholdRegions": [
         "Ege",
         "Marmara"
@@ -282,7 +288,8 @@
       "shortName": "DP",
       "color": "#DC2626",
       "leaderName": "Gültekin Uysal",
-      "initialVoteShare": 0.6,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/dp.png",
+      "initialVoteShare": 0.5,
       "strongholdRegions": [
         "Ege"
       ],
@@ -300,7 +307,8 @@
       "shortName": "HÜDA",
       "color": "#15803D",
       "leaderName": "Zekeriya Yapıcıoğlu",
-      "initialVoteShare": 0.9,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/huda.png",
+      "initialVoteShare": 0.8,
       "strongholdRegions": [
         "Güneydoğu Anadolu"
       ],
@@ -318,7 +326,8 @@
       "shortName": "VP",
       "color": "#7F1D1D",
       "leaderName": "Doğu Perinçek",
-      "initialVoteShare": 0.4,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/vatan.png",
+      "initialVoteShare": 0.3,
       "strongholdRegions": [],
       "ideology": {
         "economy": 18,
@@ -334,7 +343,8 @@
       "shortName": "TKP",
       "color": "#991B1B",
       "leaderName": "Kemal Okuyan",
-      "initialVoteShare": 0.5,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/tkp.png",
+      "initialVoteShare": 0.4,
       "strongholdRegions": [
         "Doğu Anadolu"
       ],
@@ -352,6 +362,7 @@
       "shortName": "SOL",
       "color": "#E11D48",
       "leaderName": "Önder İşleyen",
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/sol.png",
       "initialVoteShare": 0.4,
       "strongholdRegions": [
         "Karadeniz"
@@ -370,7 +381,8 @@
       "shortName": "DSP",
       "color": "#0369A1",
       "leaderName": "Önder Aksakal",
-      "initialVoteShare": 0.4,
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/dsp.png",
+      "initialVoteShare": 0.3,
       "strongholdRegions": [],
       "ideology": {
         "economy": 32,
@@ -379,6 +391,217 @@
         "foreignPolicy": 56
       },
       "tagline": "Bülent Ecevit geleneğinden gelen demokratik sol parti."
+    },
+    {
+      "id": "extra-yeniparti",
+      "name": "Yeni Parti",
+      "shortName": "YENİ PARTİ",
+      "color": "#E11D48",
+      "leaderName": "Özgür Özel",
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/yeniparti.png",
+      "initialVoteShare": 6.1,
+      "strongholdRegions": [
+        "Ege",
+        "Marmara",
+        "Akdeniz"
+      ],
+      "ideology": {
+        "economy": 36,
+        "social": 80,
+        "nationalism": 44,
+        "foreignPolicy": 30
+      },
+      "tagline": "Yenilenmeci sosyal demokrat ve büyükşehir odaklı yeni siyasi hareket."
+    },
+    {
+      "id": "extra-yeniyol",
+      "name": "Yeni Yol Partisi",
+      "shortName": "YENİ YOL",
+      "color": "#0EA5E9",
+      "leaderName": "İzzettin Küçük",
+      "logoUrl": "https://raw.githubusercontent.com/alpyildiz0/kursu-real-data/main/logos/yeniyol.png",
+      "initialVoteShare": 1.8,
+      "strongholdRegions": [
+        "İç Anadolu",
+        "Marmara"
+      ],
+      "ideology": {
+        "economy": 60,
+        "social": 38,
+        "nationalism": 50,
+        "foreignPolicy": 46
+      },
+      "tagline": "Ortak meclis grubu ve merkez reform odaklı çatı siyasi hareket."
+    }
+  ],
+  "advisors": [
+    {
+      "id": "adv-org-1",
+      "name": "Erkan Kandemir",
+      "title": "Teşkilat Koordinatörü",
+      "specialty": "org",
+      "oratory": 72,
+      "management": 92,
+      "loyalty": 89,
+      "ambition": 54,
+      "weeklySalary": 46000,
+      "bio": "İl ve ilçe kongre süreçlerini yöneten tecrübeli teşkilatçı."
+    },
+    {
+      "id": "adv-org-2",
+      "name": "Ensar Aytekin",
+      "title": "Saha ve Örgütlenme Başkanı",
+      "specialty": "org",
+      "oratory": 76,
+      "management": 85,
+      "loyalty": 86,
+      "ambition": 48,
+      "weeklySalary": 38000,
+      "bio": "Türkiye genelinde sandık ve saha örgütlenmesinden sorumlu isim."
+    },
+    {
+      "id": "adv-org-3",
+      "name": "Edip Semih Yalçın",
+      "title": "Teşkilat Stratejisti",
+      "specialty": "org",
+      "oratory": 78,
+      "management": 80,
+      "loyalty": 91,
+      "ambition": 58,
+      "weeklySalary": 34000,
+      "bio": "Köklü teşkilat disiplini ve yerel kampanya planlamasında uzman."
+    },
+    {
+      "id": "adv-eco-1",
+      "name": "Mehmet Şimşek",
+      "title": "Makroekonomi Kurmayı",
+      "specialty": "economy",
+      "oratory": 81,
+      "management": 93,
+      "loyalty": 80,
+      "ambition": 44,
+      "weeklySalary": 50000,
+      "bio": "Uluslararası finans çevrelerinde tanınan maliye ve para politikası uzmanı."
+    },
+    {
+      "id": "adv-eco-2",
+      "name": "Kerem Alkin",
+      "title": "Ekonomi ve Dış Ticaret Danışmanı",
+      "specialty": "economy",
+      "oratory": 77,
+      "management": 84,
+      "loyalty": 82,
+      "ambition": 50,
+      "weeklySalary": 39000,
+      "bio": "Küresel piyasalar, sanayi politikası ve ihracat stratejisi uzmanı."
+    },
+    {
+      "id": "adv-eco-3",
+      "name": "Özgür Demirtaş",
+      "title": "Finans Stratejisti",
+      "specialty": "economy",
+      "oratory": 89,
+      "management": 82,
+      "loyalty": 74,
+      "ambition": 62,
+      "weeklySalary": 44000,
+      "bio": "Enflasyon, verimlilik ve yüksek teknoloji ekonomisi vurgusuyla öne çıkan isim."
+    },
+    {
+      "id": "adv-med-1",
+      "name": "Fahrettin Altun",
+      "title": "İletişim Stratejisi Başkanı",
+      "specialty": "media",
+      "oratory": 84,
+      "management": 88,
+      "loyalty": 90,
+      "ambition": 56,
+      "weeklySalary": 46000,
+      "bio": "Ulusal medya gündemi, kamu iletişimi ve kriz yönetimi uzmanı."
+    },
+    {
+      "id": "adv-med-2",
+      "name": "Deniz Yücel",
+      "title": "Parti Sözcüsü",
+      "specialty": "media",
+      "oratory": 87,
+      "management": 79,
+      "loyalty": 84,
+      "ambition": 60,
+      "weeklySalary": 36000,
+      "bio": "Basın toplantıları ve canlı yayın tartışmalarında öne çıkan hukukçu sözcü."
+    },
+    {
+      "id": "adv-med-3",
+      "name": "Ömer Çelik",
+      "title": "Baş Sözcü & Siyasi İletişimci",
+      "specialty": "media",
+      "oratory": 91,
+      "management": 83,
+      "loyalty": 88,
+      "ambition": 52,
+      "weeklySalary": 42000,
+      "bio": "Diplomatik dil ve siyasi polemik yönetimiyle tanınan kıdemli sözcü."
+    },
+    {
+      "id": "adv-law-1",
+      "name": "Hayati Yazıcı",
+      "title": "Anayasa & Seçim Hukuku Başkanı",
+      "specialty": "law",
+      "oratory": 75,
+      "management": 91,
+      "loyalty": 90,
+      "ambition": 39,
+      "weeklySalary": 43000,
+      "bio": "Siyasi partiler hukuku ve seçim mevzuatında duayen isim."
+    },
+    {
+      "id": "adv-law-2",
+      "name": "Gül Çiftci",
+      "title": "Hukuk ve Seçim İşleri Koordinatörü",
+      "specialty": "law",
+      "oratory": 76,
+      "management": 84,
+      "loyalty": 87,
+      "ambition": 54,
+      "weeklySalary": 35000,
+      "bio": "YSK itiraz süreçleri ve sandık güvenliği operasyonlarını yönetiyor."
+    },
+    {
+      "id": "adv-yth-1",
+      "name": "Yusuf İbiş",
+      "title": "Gençlik Kolları Başkanı",
+      "specialty": "youth",
+      "oratory": 84,
+      "management": 79,
+      "loyalty": 86,
+      "ambition": 72,
+      "weeklySalary": 27000,
+      "bio": "Üniversite ve gençlik teşkilatlarını dijital kampanyalarla büyüten isim."
+    },
+    {
+      "id": "adv-yth-2",
+      "name": "Cem Aydın",
+      "title": "Gençlik Örgütlenmesi Lideri",
+      "specialty": "youth",
+      "oratory": 86,
+      "management": 76,
+      "loyalty": 85,
+      "ambition": 68,
+      "weeklySalary": 25000,
+      "bio": "Kampüs etkinlikleri ve sosyal medya mobilizasyonunda etkili genç lider."
+    },
+    {
+      "id": "adv-yth-3",
+      "name": "İzzet Ulvi Yönter",
+      "title": "Gençlik ve Saha Koordinatörü",
+      "specialty": "youth",
+      "oratory": 82,
+      "management": 77,
+      "loyalty": 91,
+      "ambition": 59,
+      "weeklySalary": 26000,
+      "bio": "Genç taban ve miting organizasyonlarını koordine eden deneyimli siyasetçi."
     }
   ],
   "cabinetPool": [
@@ -534,6 +757,69 @@
       "competence": 94,
       "weeklySalary": 50000,
       "bio": "67. Türkiye Hükûmeti Ulaştırma ve Altyapı Bakanı."
+    },
+    {
+      "id": "cab-shadow-1",
+      "name": "Yalçın Karatepe",
+      "title": "Gölge Hazine ve Maliye Bakanı",
+      "specialty": "economy",
+      "competence": 86,
+      "weeklySalary": 39000,
+      "bio": "Ekonomi politikaları ve bütçe disiplini üzerine muhalefet gölge kabine üyesi."
+    },
+    {
+      "id": "cab-shadow-2",
+      "name": "Murat Bakan",
+      "title": "Gölge İçişleri Bakanı",
+      "specialty": "interior",
+      "competence": 81,
+      "weeklySalary": 37000,
+      "bio": "Kamu güvenliği, göç ve yerel idare politikaları koordinatörü."
+    },
+    {
+      "id": "cab-shadow-3",
+      "name": "Gökçe Gökçen",
+      "title": "Gölge Adalet Bakanı",
+      "specialty": "justice",
+      "competence": 84,
+      "weeklySalary": 38000,
+      "bio": "Yargı bağımsızlığı ve temel haklar alanında gölge kabine sözcüsü."
+    },
+    {
+      "id": "cab-shadow-4",
+      "name": "Suat Özçağdaş",
+      "title": "Gölge Millî Eğitim Bakanı",
+      "specialty": "education",
+      "competence": 82,
+      "weeklySalary": 36000,
+      "bio": "Eğitimde fırsat eşitliği ve müfredat reformu çalışmaları yürütüyor."
+    },
+    {
+      "id": "cab-shadow-5",
+      "name": "Zeliha Aksaz Şahbaz",
+      "title": "Gölge Sağlık Bakanı",
+      "specialty": "health",
+      "competence": 80,
+      "weeklySalary": 36000,
+      "bio": "Kamu sağlığı ve birinci basamak sağlık hizmetleri politika sorumlusu."
+    },
+    {
+      "id": "cab-shadow-6",
+      "name": "İlhan Uzgel",
+      "title": "Gölge Dışişleri Bakanı",
+      "specialty": "foreign",
+      "competence": 85,
+      "weeklySalary": 38000,
+      "bio": "Uluslararası ilişkiler profesörü ve dış politika gölge kabine koordinatörü."
+    },
+    {
+      "id": "cab-shadow-7",
+      "name": "Ümit Özlale",
+      "title": "Ekonomi ve Kalkınma Sözcüsü",
+      "specialty": "economy",
+      "competence": 87,
+      "weeklySalary": 40000,
+      "bio": "Kalkınma planlaması ve vergi reformu odaklı muhalefet ekonomisti."
     }
   ],
   "localLeaders": {
@@ -1743,6 +2029,32 @@
         "Düzce Merkez": "Faruk Özlü"
       }
     },
+    "05": {
+      "mayor": "Turgay Sevindi",
+      "districts": {
+        "Göynücek": "Kemal Şahin",
+        "Gümüşhacıköy": "Zehra Özyol",
+        "Hamamözü": "Cihan Demir",
+        "Merzifon": "Alp Kargı",
+        "Suluova": "Rifat Uzun",
+        "Taşova": "Ömer Özalp",
+        "Amasya Merkez": "Turgay Sevindi"
+      }
+    },
+    "08": {
+      "mayor": "Bilgehan Erdem",
+      "districts": {
+        "Ardanuç": "Emrah Yılmaz",
+        "Arhavi": "Turgay Ataselim",
+        "Borçka": "Ercan Orhan",
+        "Hopa": "Utku Cihan",
+        "Kemalpaşa": "Erhan Yılmaz",
+        "Murgul": "Mehmet Yıldırım",
+        "Şavşat": "Durmuş Aydın",
+        "Yusufeli": "Barış Demirci",
+        "Artvin Merkez": "Bilgehan Erdem"
+      }
+    },
     "02": {
       "mayor": "Abdurrahman Tutdere",
       "districts": {
@@ -1770,16 +2082,24 @@
         "Ağrı Merkez": "Hazal Aras"
       }
     },
-    "05": {
-      "mayor": "Turgay Sevindi",
+    "01": {
+      "mayor": "Zeydan Karalar",
       "districts": {
-        "Göynücek": "Kemal Şahin",
-        "Gümüşhacıköy": "Zehra Özyol",
-        "Hamamözü": "Cihan Demir",
-        "Merzifon": "Alp Kargı",
-        "Suluova": "Rifat Uzun",
-        "Taşova": "Ömer Özalp",
-        "Amasya Merkez": "Turgay Sevindi"
+        "Aladağ": "Kemal Özdemir",
+        "Ceyhan": "Kadir Aydar",
+        "Çukurova": "Emrah Kozay",
+        "Feke": "Cömert Özen",
+        "İmamoğlu": "Kasım Karaköse",
+        "Karaisalı": "Bekir Şimşek",
+        "Karataş": "Ali Bedrettin Karataş",
+        "Kozan": "Mustafa Atlı",
+        "Pozantı": "Ali Avan",
+        "Saimbeyli": "Mahmut Dal",
+        "Sarıçam": "Bilal Uludağ",
+        "Seyhan": "[[Oya Tekin",
+        "Tufanbeyli": "Ahmet Aktürk",
+        "Yumurtalık": "Erdinç Altıok",
+        "Yüreğir": "Ali Demirçalı"
       }
     },
     "07": {
@@ -1806,38 +2126,26 @@
         "Serik": "Kadir Kumbul"
       }
     },
-    "08": {
-      "mayor": "Bilgehan Erdem",
+    "09": {
+      "mayor": "Özlem Çerçioğlu",
       "districts": {
-        "Ardanuç": "Emrah Yılmaz",
-        "Arhavi": "Turgay Ataselim",
-        "Borçka": "Ercan Orhan",
-        "Hopa": "Utku Cihan",
-        "Kemalpaşa": "Erhan Yılmaz",
-        "Murgul": "Mehmet Yıldırım",
-        "Şavşat": "Durmuş Aydın",
-        "Yusufeli": "Barış Demirci",
-        "Artvin Merkez": "Bilgehan Erdem"
-      }
-    },
-    "01": {
-      "mayor": "Zeydan Karalar",
-      "districts": {
-        "Aladağ": "Kemal Özdemir",
-        "Ceyhan": "Kadir Aydar",
-        "Çukurova": "Emrah Kozay",
-        "Feke": "Cömert Özen",
-        "İmamoğlu": "Kasım Karaköse",
-        "Karaisalı": "Bekir Şimşek",
-        "Karataş": "Ali Bedrettin Karataş",
-        "Kozan": "Mustafa Atlı",
-        "Pozantı": "Ali Avan",
-        "Saimbeyli": "Mahmut Dal",
-        "Sarıçam": "Bilal Uludağ",
-        "Seyhan": "[[Oya Tekin",
-        "Tufanbeyli": "Ahmet Aktürk",
-        "Yumurtalık": "Erdinç Altıok",
-        "Yüreğir": "Ali Demirçalı"
+        "Bozdoğan": "Mustafa Galip Özel",
+        "Buharkent": "Mehmet Erol",
+        "Çine": "Mehmet Kıvrak",
+        "Didim": "Hatice Gençay",
+        "Efeler": "Anıl Yetişkin",
+        "Germencik": "Burak Zencirci",
+        "İncirliova": "Aytekin Kaya",
+        "Karacasu": "Mustafa Büyükyapıcı",
+        "Karpuzlu": "Hilmi Dönmez",
+        "Koçarlı": "Özgür Arıcı",
+        "Köşk": "Nuri Güler",
+        "Kuşadası": "Ömer Günel",
+        "Kuyucak": "Uğur Doğanca",
+        "Nazilli": "Ertuğrul Tetik",
+        "Söke": "Mustafa İberya Arıkan",
+        "Sultanhisar": "Osman Yıldırımkaya",
+        "Yenipazar": "Malik Ercan"
       }
     },
     "03": {
@@ -1861,28 +2169,6 @@
         "Sultandağı": "Mehmet Aldırmaz",
         "Şuhut": "Muhittin Özaşkın",
         "Afyonkarahisar Merkez": "Burcu Köksal"
-      }
-    },
-    "09": {
-      "mayor": "Özlem Çerçioğlu",
-      "districts": {
-        "Bozdoğan": "Mustafa Galip Özel",
-        "Buharkent": "Mehmet Erol",
-        "Çine": "Mehmet Kıvrak",
-        "Didim": "Hatice Gençay",
-        "Efeler": "Anıl Yetişkin",
-        "Germencik": "Burak Zencirci",
-        "İncirliova": "Aytekin Kaya",
-        "Karacasu": "Mustafa Büyükyapıcı",
-        "Karpuzlu": "Hilmi Dönmez",
-        "Koçarlı": "Özgür Arıcı",
-        "Köşk": "Nuri Güler",
-        "Kuşadası": "Ömer Günel",
-        "Kuyucak": "Uğur Doğanca",
-        "Nazilli": "Ertuğrul Tetik",
-        "Söke": "Mustafa İberya Arıkan",
-        "Sultanhisar": "Osman Yıldırımkaya",
-        "Yenipazar": "Malik Ercan"
       }
     },
     "06": {
