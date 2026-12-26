@@ -929,11 +929,11 @@
         "Keles": "Ali Doğru",
         "Kestel": "Ferhat Erol",
         "Mudanya": "Deniz Dalgıç",
-        "Mustafakemalpaşa": "[[Şükrü Erdem",
+        "Mustafakemalpaşa": "Şükrü Erdem",
         "Nilüfer": "Şadi Özdemir",
         "Orhaneli": "Ali Osman Tayır",
         "Orhangazi": "Bekir Aydın",
-        "Osmangazi": "[[Erkan Aydın (siyasetçi)",
+        "Osmangazi": "Erkan Aydın",
         "Yenişehir": "Ercan Özel",
         "Yıldırım": "Oktay Yılmaz"
       }
@@ -1100,7 +1100,7 @@
         "Pasinler": "Ünsal Sertoğlu",
         "Pazaryolu": "İbrahim Şahin",
         "Şenkaya": "Görbil Özcan",
-        "Tekman": "Abdurrahman Sever<ref>{{Web kaynağı",
+        "Tekman": "Abdurrahman Sever",
         "Tortum": "Muammer Yiğider",
         "Uzundere": "Muhammet Halis Özsoy",
         "Yakutiye": "Mahmut Uçar"
@@ -1207,7 +1207,7 @@
         "Aksu": "Veli Kahraman",
         "Atabey": "Serdar Pehlivan",
         "Eğirdir": "Mustafa Özer",
-        "Gelendost": "Mustafa Özmen{{efn",
+        "Gelendost": "Mustafa Özmen",
         "Gönen": "Osman Kesmen",
         "Keçiborlu": "Yusuf Murat Parlak",
         "Senirkent": "Hüseyin Baykal",
@@ -1242,43 +1242,43 @@
       "districts": {
         "Adalar": "Ali Ercan Akpolat",
         "Arnavutköy": "Mustafa Candaroğlu",
-        "Ataşehir": "[[Onursal Adıgüzel",
+        "Ataşehir": "Onursal Adıgüzel",
         "Avcılar": "Utku Caner Çaykara",
         "Bağcılar": "Abdullah Özdemir",
         "Bahçelievler": "Hakan Bahadır",
         "Bakırköy": "Ayşegül Özdemir Ovalıoğlu",
-        "Başakşehir": "[[Yasin Kartoğlu",
+        "Başakşehir": "Yasin Kartoğlu",
         "Bayrampaşa": "Hasan Mutlu",
-        "Beşiktaş": "[[Rıza Akpolat",
-        "Beykoz": "[[Alaattin Köseler",
-        "Beylikdüzü": "[[Mehmet Murat Çalık",
-        "Beyoğlu": "[[İnan Güney",
+        "Beşiktaş": "Rıza Akpolat",
+        "Beykoz": "Alaattin Köseler",
+        "Beylikdüzü": "Mehmet Murat Çalık",
+        "Beyoğlu": "İnan Güney",
         "Büyükçekmece": "Hasan Akgün",
         "Çatalca": "Erhan Güzel",
-        "Çekmeköy": "[[Orhan Çerkez",
-        "Esenler": "[[Tevfik Göksu",
-        "Esenyurt": "[[Ahmet Özer (siyasetçi)",
+        "Çekmeköy": "Orhan Çerkez",
+        "Esenler": "Tevfik Göksu",
+        "Esenyurt": "Ahmet Özer",
         "Eyüpsultan": "Mithat Bülent Özmen",
-        "Fatih": "[[Mehmet Ergün Turan",
+        "Fatih": "Mehmet Ergün Turan",
         "Gaziosmanpaşa": "Hakan Bahçetepe",
         "Güngören": "Bünyamin Demir",
-        "Kadıköy": "[[Mesut Kösedağı",
+        "Kadıköy": "Mesut Kösedağı",
         "Kâğıthane": "Mevlüt Öztekin",
-        "Kartal": "[[Gökhan Yüksel",
+        "Kartal": "Gökhan Yüksel",
         "Küçükçekmece": "Kemal Çebi",
-        "Maltepe": "[[Esin Köymen",
-        "Pendik": "[[Ahmet Cin",
+        "Maltepe": "Esin Köymen",
+        "Pendik": "Ahmet Cin",
         "Sancaktepe": "Alper Yeğin",
         "Sarıyer": "Mustafa Oktay Aksu",
         "Silivri": "Bora Balcıoğlu",
         "Sultanbeyli": "Ali Tombaş",
         "Sultangazi": "Abdurrahman Dursun",
         "Şile": "Özgür Kabadayı",
-        "Şişli": "[[Resul Emrah Şahan",
+        "Şişli": "Resul Emrah Şahan",
         "Tuzla": "Eren Ali Bingöl",
-        "Ümraniye": "[[İsmet Yıldırım",
-        "Üsküdar": "[[Sinem Dedetaş",
-        "Zeytinburnu": "[[Ömer Arısoy"
+        "Ümraniye": "İsmet Yıldırım",
+        "Üsküdar": "Sinem Dedetaş",
+        "Zeytinburnu": "Ömer Arısoy"
       }
     },
     "35": {
@@ -1292,7 +1292,7 @@
         "Beydağ": "Şakir Başaran",
         "Bornova": "Ömer Eşki",
         "Buca": "Görkem Duman",
-        "Çeşme": "[[Lâl Denizli",
+        "Çeşme": "Lâl Denizli",
         "Çiğli": "Onur Emrah Yıldız",
         "Dikili": "Adil Kırgöz",
         "Foça": "Saniye Fıçı",
@@ -1304,7 +1304,7 @@
         "Kemalpaşa": "Mehmet Türkmen",
         "Kınık": "Sema Bodur",
         "Kiraz": "Nasuh Coşkun",
-        "Konak": "[[Nilüfer Çınarlı Mutlu",
+        "Konak": "Nilüfer Çınarlı Mutlu",
         "Menderes": "İlkay Çiçek",
         "Menemen": "Aydın Pehlivan",
         "Narlıdere": "Erman Uzun",
@@ -1493,7 +1493,7 @@
       "mayor": "Ferdi Zeyrek",
       "districts": {
         "Ahmetli": "Fuat Mintaş",
-        "Akhisar": "[[Besim Dutlulu",
+        "Akhisar": "Besim Dutlulu",
         "Alaşehir": "Ahmet Öküzcüoğlu",
         "Demirci": "Erkan Kara",
         "Gölmarmara": "Cem Aykan",
@@ -1506,7 +1506,7 @@
         "Saruhanlı": "Ekrem Cıllı",
         "Selendi": "Murat Daban",
         "Soma": "Sercan Okur",
-        "Şehzadeler": "[[Gülşah Durbay",
+        "Şehzadeler": "Gülşah Durbay",
         "Turgutlu": "Çetin Akın",
         "Yunusemre": "Musa Semih Balaban"
       }
@@ -1543,7 +1543,7 @@
       }
     },
     "48": {
-      "mayor": "[[Ahmet Aras (siyasetçi)",
+      "mayor": "Ahmet Aras",
       "districts": {
         "Bodrum": "Tamer Mandalinci",
         "Dalaman": "Sezer Durmuş",
@@ -1596,7 +1596,7 @@
       }
     },
     "52": {
-      "mayor": "[[Hilmi Güler",
+      "mayor": "Hilmi Güler",
       "districts": {
         "Akkuş": "İsa Demirci",
         "Altınordu": "Ulaş Tepe",
@@ -1803,12 +1803,12 @@
         "Birecik": "Mehmet Begit",
         "Bozova": "Aygül Kapıkayalı",
         "Ceylanpınar": "Uğur Kahraman",
-        "Eyyübiye": "[[Mehmet Kuş",
+        "Eyyübiye": "Mehmet Kuş",
         "Halfeti": "Mehmet Karayılan",
         "Haliliye": "Mehmet Canpolat",
         "Harran": "Mahmut Özyavuz",
         "Hilvan": "Serhan Paydaş",
-        "Karaköprü": "[[Nihat Çiftçi",
+        "Karaköprü": "Nihat Çiftçi",
         "Siverek": "Ali Murat Bucak",
         "Suruç": "Ayten Kaya",
         "Viranşehir": "Serhat Dicle İnan"
@@ -1844,7 +1844,7 @@
       }
     },
     "66": {
-      "mayor": "[[Kazım Arslan (1959 doğumlu siyasetçi)",
+      "mayor": "Kazım Arslan",
       "districts": {
         "Akdağmadeni": "Nezih Yalçın",
         "Aydıncık": "Mustafa Tekçam",
@@ -1859,7 +1859,7 @@
         "Şefaatli": "Zeki Bozkurt",
         "Yenifakılı": "Musa Sarıaslan",
         "Yerköy": "Fatih Arslan",
-        "Yozgat Merkez": "[[Kazım Arslan (1959 doğumlu siyasetçi)"
+        "Yozgat Merkez": "Kazım Arslan"
       }
     },
     "67": {
@@ -1867,9 +1867,9 @@
       "districts": {
         "Alaplı": "Nuri Tekin",
         "Çaycuma": "Bülent Kantarcı",
-        "Devrek": "[[Özcan Ulupınar",
+        "Devrek": "Özcan Ulupınar",
         "Gökçebey": "Vedat Öztürk",
-        "Ereğli": "Halil Posbıyık<ref>{{Web kaynağı",
+        "Ereğli": "Halil Posbıyık",
         "Kilimli": "Kamil Altun",
         "Kozlu": "Altuğ Dökmeci",
         "Zonguldak Merkez": "Tahsin Erdem"
@@ -1969,7 +1969,7 @@
       "districts": {
         "Aralık": "Mustafa Güzelkaya",
         "Karakoyunlu": "Bayram Ali Ballı",
-        "Tuzluca": "Cemal Kurnaz<ref>{{Web kaynağı",
+        "Tuzluca": "Cemal Kurnaz",
         "Iğdır Merkez": "Mehmet Nuri Güneş"
       }
     },
@@ -2096,7 +2096,7 @@
         "Pozantı": "Ali Avan",
         "Saimbeyli": "Mahmut Dal",
         "Sarıçam": "Bilal Uludağ",
-        "Seyhan": "[[Oya Tekin",
+        "Seyhan": "Oya Tekin",
         "Tufanbeyli": "Ahmet Aktürk",
         "Yumurtalık": "Erdinç Altıok",
         "Yüreğir": "Ali Demirçalı"
@@ -2121,7 +2121,7 @@
         "Konyaaltı": "Cem Kotan",
         "Korkuteli": "Saniye Caran",
         "Kumluca": "Mesut Avcıoğlu",
-        "Manavgat": "[[Niyazi Nefi Kara",
+        "Manavgat": "Niyazi Nefi Kara",
         "Muratpaşa": "Ümit Uysal",
         "Serik": "Kadir Kumbul"
       }
@@ -2190,7 +2190,7 @@
         "Haymana": "Levent Koç",
         "Kahramankazan": "Selim Çırpanoğlu",
         "Kalecik": "Satılmış Karakoç",
-        "Keçiören": "Mesut Özarslan{{efn",
+        "Keçiören": "Mesut Özarslan",
         "Kızılcahamam": "Süleyman Acar",
         "Mamak": "Veli Gündüz Şahin",
         "Nallıhan": "Ertunç Güngör",
